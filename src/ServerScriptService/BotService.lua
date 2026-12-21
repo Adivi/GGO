@@ -14,6 +14,7 @@ local RunService = game:GetService("RunService")
 local PathfindingService = game:GetService("PathfindingService")
 local Workspace = game:GetService("Workspace")
 local Debris = game:GetService("Debris")
+local CollectionService = game:GetService("CollectionService")
 
 local WeaponConfig = require(ReplicatedStorage:WaitForChild("WeaponConfig"))
 local EquipmentConfig = require(ReplicatedStorage:WaitForChild("EquipmentConfig"))
@@ -456,6 +457,9 @@ local function checkStuck(bot, now)
 end
 
 local function think(bot, now)
+	-- il peso (che cala man mano che spara) serve ai client per il rumore dei passi
+	bot.model:SetAttribute("Weight", math.floor(PlayerState.WeightOf(bot.state) * 10 + 0.5) / 10)
+
 	-- cura in corso
 	if bot.healUntil > 0 then
 		if now < bot.healUntil then
@@ -632,6 +636,11 @@ function BotService.Spawn(params)
 		lastMoveCheck = os.clock(),
 	}
 	bots[model] = bot
+
+	-- tag e attributi letti da FootstepClient per i passi dei bot
+	CollectionService:AddTag(model, "Bot")
+	model:SetAttribute("Weight", math.floor(PlayerState.WeightOf(state) * 10 + 0.5) / 10)
+	model:SetAttribute("Sprinting", false)
 
 	humanoid.Died:Connect(function()
 		if bot.dead then
