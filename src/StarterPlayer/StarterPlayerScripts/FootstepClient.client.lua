@@ -3,8 +3,8 @@
 -- Chi corre fa ancora più rumore. Vale per i giocatori e per i bot: legge gli attributi "Weight" e
 -- "Sprinting" impostati dal server (sul Player o sul modello del bot, che ha il tag "Bot").
 --
--- IMPORTANTE: per non avere i passi doppi, crea in StarterPlayerScripts un LocalScript VUOTO
--- chiamato esattamente "RbxCharacterSounds": sostituisce quello predefinito di Roblox.
+-- Per non avere i passi doppi il progetto include un LocalScript vuoto chiamato "RbxCharacterSounds"
+-- (sostituisce quello predefinito di Roblox): non cancellarlo.
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")

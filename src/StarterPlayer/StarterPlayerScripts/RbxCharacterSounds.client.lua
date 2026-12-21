@@ -1,0 +1,2 @@
+-- LocalScript vuoto: sostituisce lo script predefinito dei suoni del personaggio di Roblox,
+-- così i passi li gestisce solo FootstepClient (peso, corsa, bot). Non cancellarlo e non rinominarlo.

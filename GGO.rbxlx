@@ -1,0 +1,4895 @@
+<roblox xmlns:xmime="http://www.w3.org/2005/05/xmlmime" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://www.roblox.com/roblox.xsd" version="4">
+	<Meta name="ExplicitAutoJoints">true</Meta>
+	<External>null</External>
+	<External>nil</External>
+	<Item class="Workspace" referent="RBX0000000000000000000000000000004B">
+		<Properties>
+			<string name="Name">Workspace</string>
+		</Properties>
+		<Item class="Part" referent="RBX00000000000000000000000000000001">
+			<Properties>
+				<string name="Name">Baseplate</string>
+				<bool name="Anchored">true</bool>
+				<int name="BrickColor">199</int>
+				<CoordinateFrame name="CFrame"><X>0</X><Y>-0.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+				<Vector3 name="size"><X>1000</X><Y>1</Y><Z>1000</Z></Vector3>
+				<Vector3 name="Size"><X>1000</X><Y>1</Y><Z>1000</Z></Vector3>
+			</Properties>
+		</Item>
+		<Item class="Folder" referent="RBX00000000000000000000000000000048">
+			<Properties>
+				<string name="Name">TestMap</string>
+			</Properties>
+			<Item class="Part" referent="RBX00000000000000000000000000000002">
+				<Properties>
+					<string name="Name">Crate1</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-133.9</X><Y>3.3</Y><Z>-265.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.4</X><Y>6.6</Y><Z>10.2</Z></Vector3>
+					<Vector3 name="Size"><X>8.4</X><Y>6.6</Y><Z>10.2</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000003">
+				<Properties>
+					<string name="Name">Wall2</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>311.4</X><Y>4.0</Y><Z>-216.8</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>27.2</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>27.2</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000004">
+				<Properties>
+					<string name="Name">Wall3</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-57.4</X><Y>4.0</Y><Z>248.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>22.9</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>22.9</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000005">
+				<Properties>
+					<string name="Name">Crate4</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>58.6</X><Y>3.8</Y><Z>-78.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.3</X><Y>7.6</Y><Z>9.7</Z></Vector3>
+					<Vector3 name="Size"><X>8.3</X><Y>7.6</Y><Z>9.7</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000006">
+				<Properties>
+					<string name="Name">Crate5</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>30.9</X><Y>2.65</Y><Z>53.9</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>12.1</X><Y>5.3</Y><Z>11.4</Z></Vector3>
+					<Vector3 name="Size"><X>12.1</X><Y>5.3</Y><Z>11.4</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000007">
+				<Properties>
+					<string name="Name">Wall6</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-97.0</X><Y>4.0</Y><Z>36.3</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>19.3</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>19.3</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000008">
+				<Properties>
+					<string name="Name">Wall7</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>24.1</X><Y>4.0</Y><Z>210.7</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>38.3</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>38.3</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000009">
+				<Properties>
+					<string name="Name">Wall8</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>223.7</X><Y>4.0</Y><Z>151.2</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>30.6</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>30.6</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000000A">
+				<Properties>
+					<string name="Name">Crate9</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>174.4</X><Y>3.15</Y><Z>-161.2</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.7</X><Y>6.3</Y><Z>12.5</Z></Vector3>
+					<Vector3 name="Size"><X>8.7</X><Y>6.3</Y><Z>12.5</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000000B">
+				<Properties>
+					<string name="Name">Crate10</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>329.3</X><Y>3.35</Y><Z>-59.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.5</X><Y>6.7</Y><Z>12.7</Z></Vector3>
+					<Vector3 name="Size"><X>8.5</X><Y>6.7</Y><Z>12.7</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000000C">
+				<Properties>
+					<string name="Name">Wall11</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-121.5</X><Y>4.0</Y><Z>-113.9</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>35.5</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>35.5</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000000D">
+				<Properties>
+					<string name="Name">Crate12</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>338.0</X><Y>3.55</Y><Z>-19.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.4</X><Y>7.1</Y><Z>11.9</Z></Vector3>
+					<Vector3 name="Size"><X>8.4</X><Y>7.1</Y><Z>11.9</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000000E">
+				<Properties>
+					<string name="Name">Wall13</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>244.7</X><Y>4.0</Y><Z>-163.7</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>32.7</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>32.7</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000000F">
+				<Properties>
+					<string name="Name">Wall14</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-109.8</X><Y>4.0</Y><Z>84.3</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>22.8</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>22.8</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000010">
+				<Properties>
+					<string name="Name">Crate15</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-191.8</X><Y>3.15</Y><Z>-82.9</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.5</X><Y>6.3</Y><Z>11.3</Z></Vector3>
+					<Vector3 name="Size"><X>8.5</X><Y>6.3</Y><Z>11.3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000011">
+				<Properties>
+					<string name="Name">Wall16</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>242.7</X><Y>4.0</Y><Z>276.6</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>27.1</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>27.1</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000012">
+				<Properties>
+					<string name="Name">Wall17</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>-246.1</X><Y>4.0</Y><Z>-203.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>28.7</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>28.7</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000013">
+				<Properties>
+					<string name="Name">Crate18</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-165.7</X><Y>3.0</Y><Z>-269.3</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>11.7</X><Y>6.0</Y><Z>8.8</Z></Vector3>
+					<Vector3 name="Size"><X>11.7</X><Y>6.0</Y><Z>8.8</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000014">
+				<Properties>
+					<string name="Name">Crate19</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>342.2</X><Y>3.8</Y><Z>117.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>10.7</X><Y>7.6</Y><Z>13.7</Z></Vector3>
+					<Vector3 name="Size"><X>10.7</X><Y>7.6</Y><Z>13.7</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000015">
+				<Properties>
+					<string name="Name">Wall20</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>226.4</X><Y>4.0</Y><Z>-81.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>20.3</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>20.3</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000016">
+				<Properties>
+					<string name="Name">Crate21</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>-45.1</X><Y>3.35</Y><Z>-296.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.6</X><Y>6.7</Y><Z>11.2</Z></Vector3>
+					<Vector3 name="Size"><X>8.6</X><Y>6.7</Y><Z>11.2</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000017">
+				<Properties>
+					<string name="Name">Wall22</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>86.4</X><Y>4.0</Y><Z>-326.6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>26.3</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>26.3</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000018">
+				<Properties>
+					<string name="Name">Wall23</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>77.7</X><Y>4.0</Y><Z>-19.6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>28.7</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>28.7</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000019">
+				<Properties>
+					<string name="Name">Wall24</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-12.3</X><Y>4.0</Y><Z>-314.7</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>25.5</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>25.5</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000001A">
+				<Properties>
+					<string name="Name">Wall25</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>342.7</X><Y>4.0</Y><Z>21.5</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>29.9</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>29.9</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000001B">
+				<Properties>
+					<string name="Name">Wall26</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-153.5</X><Y>4.0</Y><Z>108.6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>36.6</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>36.6</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000001C">
+				<Properties>
+					<string name="Name">Crate27</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-109.7</X><Y>3.45</Y><Z>-210.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>11.0</X><Y>6.9</Y><Z>11.7</Z></Vector3>
+					<Vector3 name="Size"><X>11.0</X><Y>6.9</Y><Z>11.7</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000001D">
+				<Properties>
+					<string name="Name">Crate28</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>232.6</X><Y>3.3</Y><Z>241.9</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>9.4</X><Y>6.6</Y><Z>10.1</Z></Vector3>
+					<Vector3 name="Size"><X>9.4</X><Y>6.6</Y><Z>10.1</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000001E">
+				<Properties>
+					<string name="Name">Crate29</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>-21.1</X><Y>3.7</Y><Z>-232.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>10.1</X><Y>7.4</Y><Z>12.3</Z></Vector3>
+					<Vector3 name="Size"><X>10.1</X><Y>7.4</Y><Z>12.3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000001F">
+				<Properties>
+					<string name="Name">Wall30</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>345.8</X><Y>4.0</Y><Z>-102.9</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>23.0</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>23.0</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000020">
+				<Properties>
+					<string name="Name">Crate31</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-13.2</X><Y>3.85</Y><Z>368.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.0</X><Y>7.7</Y><Z>10.1</Z></Vector3>
+					<Vector3 name="Size"><X>8.0</X><Y>7.7</Y><Z>10.1</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000021">
+				<Properties>
+					<string name="Name">Crate32</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-315.6</X><Y>3.65</Y><Z>122.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>12.7</X><Y>7.3</Y><Z>10.9</Z></Vector3>
+					<Vector3 name="Size"><X>12.7</X><Y>7.3</Y><Z>10.9</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000022">
+				<Properties>
+					<string name="Name">Wall33</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>-50.2</X><Y>4.0</Y><Z>103.2</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>38.8</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>38.8</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000023">
+				<Properties>
+					<string name="Name">Crate34</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>-74.9</X><Y>2.7</Y><Z>339.6</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>9.0</X><Y>5.4</Y><Z>8.9</Z></Vector3>
+					<Vector3 name="Size"><X>9.0</X><Y>5.4</Y><Z>8.9</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000024">
+				<Properties>
+					<string name="Name">Crate35</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>232.9</X><Y>3.5</Y><Z>-268.9</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>13.9</X><Y>7.0</Y><Z>10.1</Z></Vector3>
+					<Vector3 name="Size"><X>13.9</X><Y>7.0</Y><Z>10.1</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000025">
+				<Properties>
+					<string name="Name">Crate36</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>36.7</X><Y>2.65</Y><Z>-363.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>12.4</X><Y>5.3</Y><Z>12.5</Z></Vector3>
+					<Vector3 name="Size"><X>12.4</X><Y>5.3</Y><Z>12.5</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000026">
+				<Properties>
+					<string name="Name">Crate37</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-50.3</X><Y>2.9</Y><Z>282.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>9.3</X><Y>5.8</Y><Z>9.8</Z></Vector3>
+					<Vector3 name="Size"><X>9.3</X><Y>5.8</Y><Z>9.8</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000027">
+				<Properties>
+					<string name="Name">Crate38</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>200.4</X><Y>2.6</Y><Z>-132.2</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>13.0</X><Y>5.2</Y><Z>12.4</Z></Vector3>
+					<Vector3 name="Size"><X>13.0</X><Y>5.2</Y><Z>12.4</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000028">
+				<Properties>
+					<string name="Name">Crate39</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>123.5</X><Y>3.8</Y><Z>239.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>13.0</X><Y>7.6</Y><Z>8.8</Z></Vector3>
+					<Vector3 name="Size"><X>13.0</X><Y>7.6</Y><Z>8.8</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000029">
+				<Properties>
+					<string name="Name">Wall40</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>17.9</X><Y>4.0</Y><Z>-365.8</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>22.0</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>22.0</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000002A">
+				<Properties>
+					<string name="Name">Crate41</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-249.0</X><Y>3.0</Y><Z>-20.1</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>11.3</X><Y>6.0</Y><Z>11.1</Z></Vector3>
+					<Vector3 name="Size"><X>11.3</X><Y>6.0</Y><Z>11.1</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000002B">
+				<Properties>
+					<string name="Name">Crate42</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-13.3</X><Y>2.8</Y><Z>210.1</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.3</X><Y>5.6</Y><Z>8.3</Z></Vector3>
+					<Vector3 name="Size"><X>8.3</X><Y>5.6</Y><Z>8.3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000002C">
+				<Properties>
+					<string name="Name">Crate43</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>5.9</X><Y>3.15</Y><Z>46.9</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>13.5</X><Y>6.3</Y><Z>11.7</Z></Vector3>
+					<Vector3 name="Size"><X>13.5</X><Y>6.3</Y><Z>11.7</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000002D">
+				<Properties>
+					<string name="Name">Wall44</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>80.7</X><Y>4.0</Y><Z>-228.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>29.2</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>29.2</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000002E">
+				<Properties>
+					<string name="Name">Crate45</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>335.5</X><Y>2.9</Y><Z>151.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>13.7</X><Y>5.8</Y><Z>11.4</Z></Vector3>
+					<Vector3 name="Size"><X>13.7</X><Y>5.8</Y><Z>11.4</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000002F">
+				<Properties>
+					<string name="Name">Wall46</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>258.4</X><Y>4.0</Y><Z>-275.8</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>27.7</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>27.7</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000030">
+				<Properties>
+					<string name="Name">Wall47</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-54.5</X><Y>4.0</Y><Z>-218.4</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>20.7</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>20.7</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000031">
+				<Properties>
+					<string name="Name">Wall48</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>109.0</X><Y>4.0</Y><Z>-101.7</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>21.0</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>21.0</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000032">
+				<Properties>
+					<string name="Name">Wall49</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>343.9</X><Y>4.0</Y><Z>-77.3</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>39.8</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>39.8</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000033">
+				<Properties>
+					<string name="Name">Wall50</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>-73.1</X><Y>4.0</Y><Z>-59.8</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>20.0</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>20.0</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000034">
+				<Properties>
+					<string name="Name">Wall51</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>41.1</X><Y>4.0</Y><Z>-45.3</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>25.3</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>25.3</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000035">
+				<Properties>
+					<string name="Name">Crate52</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>318.1</X><Y>2.9</Y><Z>-206.3</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>8.5</X><Y>5.8</Y><Z>13.4</Z></Vector3>
+					<Vector3 name="Size"><X>8.5</X><Y>5.8</Y><Z>13.4</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000036">
+				<Properties>
+					<string name="Name">Wall53</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>-174.5</X><Y>4.0</Y><Z>-281.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>38.1</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>38.1</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000037">
+				<Properties>
+					<string name="Name">Crate54</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-71.5</X><Y>3.0</Y><Z>27.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>11.0</X><Y>6.0</Y><Z>9.7</Z></Vector3>
+					<Vector3 name="Size"><X>11.0</X><Y>6.0</Y><Z>9.7</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000038">
+				<Properties>
+					<string name="Name">Crate55</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-312.7</X><Y>2.9</Y><Z>-182.0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>9.3</X><Y>5.8</Y><Z>8.7</Z></Vector3>
+					<Vector3 name="Size"><X>9.3</X><Y>5.8</Y><Z>8.7</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000039">
+				<Properties>
+					<string name="Name">Crate56</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-122.2</X><Y>2.7</Y><Z>40.3</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>9.6</X><Y>5.4</Y><Z>11.2</Z></Vector3>
+					<Vector3 name="Size"><X>9.6</X><Y>5.4</Y><Z>11.2</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000003A">
+				<Properties>
+					<string name="Name">Crate57</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>-181.0</X><Y>3.3</Y><Z>-242.3</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>11.8</X><Y>6.6</Y><Z>9.2</Z></Vector3>
+					<Vector3 name="Size"><X>11.8</X><Y>6.6</Y><Z>9.2</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000003B">
+				<Properties>
+					<string name="Name">Wall58</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>0.1</X><Y>4.0</Y><Z>-244.8</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>18.4</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>18.4</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000003C">
+				<Properties>
+					<string name="Name">Crate59</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-366.0</X><Y>2.85</Y><Z>4.3</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>11.1</X><Y>5.7</Y><Z>10.7</Z></Vector3>
+					<Vector3 name="Size"><X>11.1</X><Y>5.7</Y><Z>10.7</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000003D">
+				<Properties>
+					<string name="Name">Wall60</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>242.4</X><Y>4.0</Y><Z>-51.5</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>36.4</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>36.4</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000003E">
+				<Properties>
+					<string name="Name">Wall61</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-146.1</X><Y>4.0</Y><Z>-216.5</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>22.4</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>22.4</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX0000000000000000000000000000003F">
+				<Properties>
+					<string name="Name">Wall62</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>103.3</X><Y>4.0</Y><Z>-72.4</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>19.2</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>19.2</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000040">
+				<Properties>
+					<string name="Name">Wall63</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>95.3</X><Y>4.0</Y><Z>288.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>19.2</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>19.2</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000041">
+				<Properties>
+					<string name="Name">Wall64</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>281.6</X><Y>4.0</Y><Z>129.6</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>23.3</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>23.3</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000042">
+				<Properties>
+					<string name="Name">Wall65</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">26</int>
+					<CoordinateFrame name="CFrame"><X>-239.1</X><Y>4.0</Y><Z>-175.5</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>26.0</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>26.0</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000043">
+				<Properties>
+					<string name="Name">Crate66</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>-134.1</X><Y>2.75</Y><Z>-353.8</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>9.3</X><Y>5.5</Y><Z>10.0</Z></Vector3>
+					<Vector3 name="Size"><X>9.3</X><Y>5.5</Y><Z>10.0</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000044">
+				<Properties>
+					<string name="Name">Wall67</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>-19.3</X><Y>4.0</Y><Z>2.1</Z><R00>0</R00><R01>0</R01><R02>1</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>-1</R20><R21>0</R21><R22>0</R22></CoordinateFrame>
+					<Vector3 name="size"><X>29.1</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>29.1</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000045">
+				<Properties>
+					<string name="Name">Crate68</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>241.0</X><Y>2.95</Y><Z>-270.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>10.4</X><Y>5.9</Y><Z>11.8</Z></Vector3>
+					<Vector3 name="Size"><X>10.4</X><Y>5.9</Y><Z>11.8</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000046">
+				<Properties>
+					<string name="Name">Crate69</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">194</int>
+					<CoordinateFrame name="CFrame"><X>65.0</X><Y>3.55</Y><Z>22.2</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>11.9</X><Y>7.1</Y><Z>13.3</Z></Vector3>
+					<Vector3 name="Size"><X>11.9</X><Y>7.1</Y><Z>13.3</Z></Vector3>
+				</Properties>
+			</Item>
+			<Item class="Part" referent="RBX00000000000000000000000000000047">
+				<Properties>
+					<string name="Name">Wall70</string>
+					<bool name="Anchored">true</bool>
+					<int name="BrickColor">199</int>
+					<CoordinateFrame name="CFrame"><X>200.9</X><Y>4.0</Y><Z>167.7</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+					<Vector3 name="size"><X>24.3</X><Y>8</Y><Z>3</Z></Vector3>
+					<Vector3 name="Size"><X>24.3</X><Y>8</Y><Z>3</Z></Vector3>
+				</Properties>
+			</Item>
+		</Item>
+		<Item class="Part" referent="RBX00000000000000000000000000000049">
+			<Properties>
+				<string name="Name">LobbyPlatform</string>
+				<bool name="Anchored">true</bool>
+				<int name="BrickColor">194</int>
+				<CoordinateFrame name="CFrame"><X>1000</X><Y>50</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+				<Vector3 name="size"><X>80</X><Y>2</Y><Z>80</Z></Vector3>
+				<Vector3 name="Size"><X>80</X><Y>2</Y><Z>80</Z></Vector3>
+			</Properties>
+		</Item>
+		<Item class="SpawnLocation" referent="RBX0000000000000000000000000000004A">
+			<Properties>
+				<string name="Name">LobbySpawn</string>
+				<bool name="Anchored">true</bool>
+				<int name="BrickColor">23</int>
+				<CoordinateFrame name="CFrame"><X>1000</X><Y>51.5</Y><Z>0</Z><R00>1</R00><R01>0</R01><R02>0</R02><R10>0</R10><R11>1</R11><R12>0</R12><R20>0</R20><R21>0</R21><R22>1</R22></CoordinateFrame>
+				<Vector3 name="size"><X>12</X><Y>1</Y><Z>12</Z></Vector3>
+				<Vector3 name="Size"><X>12</X><Y>1</Y><Z>12</Z></Vector3>
+				<bool name="Neutral">true</bool>
+				<int name="Duration">0</int>
+				<bool name="AllowTeamChangeOnTouch">false</bool>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="Players" referent="RBX0000000000000000000000000000004C">
+		<Properties>
+			<string name="Name">Players</string>
+			<bool name="CharacterAutoLoads">false</bool>
+		</Properties>
+	</Item>
+	<Item class="ReplicatedStorage" referent="RBX00000000000000000000000000000051">
+		<Properties>
+			<string name="Name">ReplicatedStorage</string>
+		</Properties>
+		<Item class="ModuleScript" referent="RBX0000000000000000000000000000004D">
+			<Properties>
+				<string name="Name">CommsConfig</string>
+				<ProtectedString name="Source"><![CDATA[-- ModuleScript: ReplicatedStorage > CommsConfig
+-- Radio di squadra: ogni trasmissione aumenta l'"esposizione" del segnale del team.
+-- Se l'esposizione arriva al massimo, la posizione di chi ha trasmesso viene rivelata ai nemici.
+
+local CommsConfig = {}
+
+CommsConfig.MaxExposure = 100
+CommsConfig.WarnThreshold = 60 -- da qui la barra avvisa del rischio
+CommsConfig.TraceThreshold = 100 -- a questo livello il segnale viene intercettato
+CommsConfig.PostTraceExposure = 45 -- esposizione dopo l'intercettazione
+CommsConfig.TraceCooldown = 20 -- secondi minimi tra due intercettazioni dello stesso team
+CommsConfig.TraceInaccuracy = 20 -- stud di errore sulla posizione rivelata
+
+CommsConfig.TextBaseCost = 10 -- costo di un messaggio scritto...
+CommsConfig.TextCostPerChar = 0.25 -- ...più questo per ogni carattere
+CommsConfig.QuickCost = 7 -- costo di una chiamata rapida
+
+CommsConfig.DecayDelay = 3 -- secondi di silenzio prima che l'esposizione cali
+CommsConfig.DecayPerSecond = 5
+
+CommsConfig.MaxMessageLength = 80
+CommsConfig.MessageCooldown = 0.6 -- secondi minimi tra due messaggi dello stesso giocatore
+
+-- Chiamate rapide sui tasti F1..F4 (i testi sono in Strings: "comms.quick.<id>")
+CommsConfig.QuickCalls = { "enemy", "help", "moving", "hold" }
+
+return CommsConfig
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="ModuleScript" referent="RBX0000000000000000000000000000004E">
+			<Properties>
+				<string name="Name">EquipmentConfig</string>
+				<ProtectedString name="Source"><![CDATA[-- ModuleScript: ReplicatedStorage > EquipmentConfig  (versione senza testi: i testi sono in Strings)
+-- Peso, armature, consumabili, classi preimpostate e funzioni di validazione.
+-- Tutti i numeri sono indicativi: vanno bilanciati con test di gameplay.
+
+local EquipmentConfig = {}
+
+-- ===== Movimento e stamina =====
+EquipmentConfig.MaxWeight = 40 -- oltre questo peso l'equipaggiamento non è consentito
+EquipmentConfig.BaseWalkSpeed = 16
+EquipmentConfig.BaseJumpPower = 50
+EquipmentConfig.SprintMultiplier = 1.5
+EquipmentConfig.MaxStamina = 100
+EquipmentConfig.StaminaDrain = 14 -- al secondo durante lo sprint (prima fascia di peso)
+EquipmentConfig.StaminaRegen = 10 -- al secondo quando non si corre
+EquipmentConfig.MinStaminaToSprint = 15
+EquipmentConfig.UseSpeedMultiplier = 0.3 -- velocità mentre si usa un oggetto
+EquipmentConfig.ArmorWearPerDamage = 0.45 -- punti di integrità persi per ogni punto di danno subito
+
+-- Fasce di peso (kg). Speed/Jump = moltiplicatori, StaminaCost = costo dello sprint
+EquipmentConfig.WeightTiers = {
+	{ MaxWeight = 10, Speed = 1.00, Jump = 1.00, StaminaCost = 1.00 },
+	{ MaxWeight = 20, Speed = 0.90, Jump = 0.92, StaminaCost = 1.15 },
+	{ MaxWeight = 30, Speed = 0.75, Jump = 0.82, StaminaCost = 1.35 },
+	{ MaxWeight = 40, Speed = 0.60, Jump = 0.70, StaminaCost = 1.60 },
+}
+
+-- ===== Armature =====
+-- Protection = riduzione del danno con integrità al 100%, Durability = punti di integrità
+-- I nomi mostrati sono in Strings ("armor.<chiave>")
+EquipmentConfig.ArmorOrder = { "Nessuna", "Light", "Medium", "Heavy", "Juggernaut" }
+EquipmentConfig.Armors = {
+	Nessuna = { Protection = 0, Weight = 0, Durability = 100 },
+	Light = { Protection = 0.10, Weight = 3, Durability = 100 },
+	Medium = { Protection = 0.25, Weight = 7, Durability = 100 },
+	Heavy = { Protection = 0.40, Weight = 12, Durability = 100 },
+	Juggernaut = { Protection = 0.55, Weight = 18, Durability = 100 },
+}
+
+-- ===== Consumabili =====
+EquipmentConfig.Food = {
+	Weight = 0.3,
+	Stamina = 40, -- stamina recuperata
+	UseTime = 2.5,
+	RegenBoost = 1.5, -- moltiplicatore rigenerazione stamina...
+	RegenBoostTime = 20, -- ...per questi secondi
+	Max = 6,
+}
+EquipmentConfig.Medikit = {
+	Weight = 0.8,
+	Heal = 50,
+	UseTime = 4, -- durante l'uso il giocatore è lento e vulnerabile; un colpo subito lo interrompe
+	Max = 5,
+}
+EquipmentConfig.MaxPrimaryMags = 8
+EquipmentConfig.MaxSecondaryMags = 4
+
+-- ===== Classi preimpostate (punto di partenza, poi personalizzabili) =====
+-- Nome e descrizione sono in Strings ("preset.<chiave>.name" / ".desc")
+EquipmentConfig.PresetOrder = { "PlayerKiller", "Tank", "Sniper", "Assault", "Scout" }
+EquipmentConfig.Presets = {
+	PlayerKiller = {
+		Armor = "Light", Primary = "SMG", Secondary = "Pistola", Melee = "Coltello",
+		Food = 3, Medikit = 1, PrimaryMags = 2, SecondaryMags = 2,
+	},
+	Tank = {
+		Armor = "Juggernaut", Primary = "LMG", Secondary = "Pistola", Melee = "Coltello",
+		Food = 2, Medikit = 3, PrimaryMags = 3, SecondaryMags = 2,
+	},
+	Sniper = {
+		Armor = "Light", Primary = "Cecchino", Secondary = "Pistola", Melee = "Coltello",
+		Food = 2, Medikit = 2, PrimaryMags = 3, SecondaryMags = 2,
+	},
+	Assault = {
+		Armor = "Medium", Primary = "Fucile", Secondary = "Pistola", Melee = "Coltello",
+		Food = 2, Medikit = 2, PrimaryMags = 3, SecondaryMags = 2,
+	},
+	Scout = {
+		Armor = "Light", Primary = "SMGLeggera", Secondary = "Pistola", Melee = "Coltello",
+		Food = 4, Medikit = 1, PrimaryMags = 2, SecondaryMags = 2,
+	},
+}
+
+-- ===== Funzioni condivise (client per l'anteprima, server per la verifica) =====
+
+function EquipmentConfig.GetTier(weight)
+	for _, tier in ipairs(EquipmentConfig.WeightTiers) do
+		if weight <= tier.MaxWeight then
+			return tier
+		end
+	end
+	return EquipmentConfig.WeightTiers[#EquipmentConfig.WeightTiers]
+end
+
+-- Peso totale di un equipaggiamento (le munizioni contano: caricatore inserito + di scorta)
+function EquipmentConfig.LoadoutWeight(loadout, weapons)
+	local total = EquipmentConfig.Armors[loadout.Armor].Weight
+	total += loadout.Food * EquipmentConfig.Food.Weight
+	total += loadout.Medikit * EquipmentConfig.Medikit.Weight
+
+	local function addWeapon(name, spareMags)
+		local cfg = weapons[name]
+		if not cfg then
+			return
+		end
+		total += cfg.Weight
+		if not cfg.Infinite then
+			total += (spareMags + 1) * cfg.MagWeight
+		end
+	end
+
+	addWeapon(loadout.Primary, loadout.PrimaryMags)
+	addWeapon(loadout.Secondary, loadout.SecondaryMags)
+	addWeapon(loadout.Melee, 0)
+	return total
+end
+
+-- Ricostruisce un equipaggiamento "pulito" da dati ricevuti dal client.
+-- Ritorna: clean, nil, peso   oppure   nil, chiaveErrore, [argomenti del testo]
+-- (le chiavi d'errore sono in Strings: "err.*")
+function EquipmentConfig.CleanLoadout(raw, weapons)
+	if type(raw) ~= "table" then
+		return nil, "err.invalid_loadout"
+	end
+
+	local function integer(value, max)
+		if type(value) ~= "number" or value ~= value or value % 1 ~= 0 or value < 0 or value > max then
+			return nil
+		end
+		return value
+	end
+
+	local function weaponIn(name, slot)
+		if type(name) ~= "string" then
+			return nil
+		end
+		local cfg = weapons[name]
+		if cfg and cfg.Slot == slot then
+			return name
+		end
+		return nil
+	end
+
+	if type(raw.Armor) ~= "string" or not EquipmentConfig.Armors[raw.Armor] then
+		return nil, "err.invalid_armor"
+	end
+	local primary = weaponIn(raw.Primary, "Primary")
+	local secondary = weaponIn(raw.Secondary, "Secondary")
+	local melee = weaponIn(raw.Melee, "Melee")
+	if not primary then
+		return nil, "err.invalid_primary"
+	end
+	if not secondary then
+		return nil, "err.invalid_secondary"
+	end
+	if not melee then
+		return nil, "err.invalid_melee"
+	end
+
+	local food = integer(raw.Food, EquipmentConfig.Food.Max)
+	local medikit = integer(raw.Medikit, EquipmentConfig.Medikit.Max)
+	local primaryMags = integer(raw.PrimaryMags, EquipmentConfig.MaxPrimaryMags)
+	local secondaryMags = integer(raw.SecondaryMags, EquipmentConfig.MaxSecondaryMags)
+	if not (food and medikit and primaryMags and secondaryMags) then
+		return nil, "err.invalid_amounts"
+	end
+
+	local clean = {
+		Armor = raw.Armor,
+		Primary = primary,
+		Secondary = secondary,
+		Melee = melee,
+		Food = food,
+		Medikit = medikit,
+		PrimaryMags = primaryMags,
+		SecondaryMags = secondaryMags,
+	}
+
+	local weight = EquipmentConfig.LoadoutWeight(clean, weapons)
+	if weight > EquipmentConfig.MaxWeight then
+		return nil, "err.too_heavy", weight, EquipmentConfig.MaxWeight
+	end
+	return clean, nil, weight
+end
+
+return EquipmentConfig
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="ModuleScript" referent="RBX0000000000000000000000000000004F">
+			<Properties>
+				<string name="Name">Strings</string>
+				<ProtectedString name="Source"><![CDATA[-- ModuleScript: ReplicatedStorage > Strings
+-- File di risorse: TUTTI i testi visibili al giocatore stanno qui.
+-- Uso:  Strings.Get("hud.ammo", "Pistol", 12, 36)   (i segnaposto sono quelli di string.format)
+-- Per aggiungere una lingua: Strings.AddLanguage("it", { ["hud.ammo"] = "...", ... })
+-- e poi impostare Strings.Language = "it". Le chiavi mancanti ricadono sull'inglese.
+--
+-- I server mandano ai client la CHIAVE (non il testo): ogni client la traduce da sé.
+
+local Strings = {}
+
+Strings.Language = "en"
+Strings.Fallback = "en"
+
+local tables = {}
+
+tables.en = {
+	-- ===== Weapons =====
+	["weapon.Pistola"] = "Pistol",
+	["weapon.Coltello"] = "Combat knife",
+	["weapon.SMGLeggera"] = "Light SMG",
+	["weapon.SMG"] = "SMG",
+	["weapon.Fucile"] = "Assault rifle",
+	["weapon.Pompa"] = "Shotgun",
+	["weapon.Cecchino"] = "Sniper rifle",
+	["weapon.LMG"] = "Light machine gun",
+
+	-- ===== Armor =====
+	["armor.Nessuna"] = "None",
+	["armor.Light"] = "Light",
+	["armor.Medium"] = "Medium",
+	["armor.Heavy"] = "Heavy",
+	["armor.Juggernaut"] = "Juggernaut",
+
+	-- ===== Classes =====
+	["preset.PlayerKiller.name"] = "Player Killer",
+	["preset.PlayerKiller.desc"] = "Fast, aggressive assault. Quick and mobile, but lightly protected and weak at long range.",
+	["preset.Tank.name"] = "Tank",
+	["preset.Tank.desc"] = "Durability and area control. Soaks up damage, but slow, loud and tires quickly.",
+	["preset.Sniper.name"] = "Sniper",
+	["preset.Sniper.desc"] = "Long-range precision. Huge damage, but vulnerable up close.",
+	["preset.Assault.name"] = "Assault",
+	["preset.Assault.desc"] = "Versatile fighter. Balanced in everything, with no extreme specialty.",
+	["preset.Scout.name"] = "Scout",
+	["preset.Scout.desc"] = "Exploration and mobility. Great endurance on the move, but low firepower and protection.",
+
+	-- ===== Combat HUD =====
+	["hud.slots_hint"] = "[1] Primary  [2] Secondary  [3] Melee",
+	["hud.reloading"] = "%s  |  Reloading...",
+	["hud.ammo"] = "%s  |  %d / %d",
+	["hud.hp_stamina"] = "HP %d    Stamina %d",
+	["hud.armor"] = "Armor: %s %d%%",
+	["hud.weight"] = "Weight %.1f kg  (speed %d%%)",
+	["hud.supplies"] = "Food [F] x%d    Medkit [G] x%d",
+
+	-- ===== Loadout menu =====
+	["menu.open"] = "Loadout [B]",
+	["menu.title"] = "LOADOUT",
+	["menu.armor"] = "Armor",
+	["menu.primary"] = "Primary",
+	["menu.secondary"] = "Secondary",
+	["menu.melee"] = "Melee",
+	["menu.food"] = "Food",
+	["menu.medkit"] = "Medkit",
+	["menu.mags"] = "Magazines",
+	["menu.weight"] = "Weight: %.1f / %d kg   |   Speed %d%%",
+	["menu.confirm"] = "CONFIRM",
+	["menu.close"] = "Close",
+	["loadout.confirmed"] = "Loadout confirmed",
+	["loadout.only_in_lobby"] = "You can only change your loadout in the lobby",
+	["err.invalid_loadout"] = "Invalid loadout",
+	["err.invalid_armor"] = "Invalid armor",
+	["err.invalid_primary"] = "Invalid primary weapon",
+	["err.invalid_secondary"] = "Invalid secondary weapon",
+	["err.invalid_melee"] = "Invalid melee weapon",
+	["err.invalid_amounts"] = "Invalid quantities",
+	["err.too_heavy"] = "Too heavy: %.1f kg (max %d kg)",
+
+	-- ===== Loot =====
+	["loot.pickup_action"] = "Pick up",
+	["loot.picked_up"] = "Picked up: %s",
+	["loot.too_heavy"] = "Too heavy: drop something (X) to pick this up",
+	["loot.no_compatible"] = "You have no compatible weapon",
+	["loot.rounds"] = "%d rounds",
+	["loot.armor_label"] = "%s armor (%d%%)",
+	["loot.food"] = "Food x%d",
+	["loot.medkit"] = "Medkit x%d",
+	["loot.ammo"] = "%s ammo x%d",
+	["drop.title"] = "DROP ITEMS  [X]",
+	["drop.armor"] = "Armor",
+	["drop.food"] = "One food",
+	["drop.medkit"] = "One medkit",
+	["drop.ammo"] = "Spare magazine",
+
+	-- ===== Match announcements =====
+	["match.countdown"] = "The match starts in %d...",
+	["match.started"] = "The match has begun! Last squad standing wins",
+	["match.zone_in"] = "The safe zone shrinks in %d seconds",
+	["match.zone_shrinking"] = "The safe zone is shrinking!",
+	["match.radar_pulse"] = "Radar pulse: squad positions revealed",
+	["match.kill"] = "%s eliminated %s",
+	["match.zone_kill"] = "%s was eliminated by the zone",
+	["match.winner"] = "%s wins the tournament!",
+	["match.draw"] = "Draw: no squad survived",
+	["match.in_progress"] = "Match in progress: you will join the next one",
+	["match.bots_added"] = "%d bots joined to complete the squads",
+	["match.humans_out"] = "All players are out: round over",
+	["match.squad_bots"] = "Your squad was completed with %d bot(s)",
+	["match.squad_health"] = "Your squad took the health bonus: +%d max HP",
+
+	-- ===== Squad choice (incomplete squads) =====
+	["squad.title"] = "YOUR SQUAD IS INCOMPLETE",
+	["squad.missing"] = "%d slot(s) open. Choose how to fill the gap before the timer ends:",
+	["squad.opt_bots"] = "Fill with %d bot(s)",
+	["squad.opt_health"] = "+%d max HP bonus",
+	["squad.votes"] = "Votes: bots %d | health %d (tie = bots)",
+	["squad.members"] = "Squad: %s",
+
+	-- ===== Team radio =====
+	["comms.signal"] = "Team radio: %d%%",
+	["comms.risk"] = "RISK OF DETECTION",
+	["comms.hint"] = "[T] Type   [F1-F4] Quick calls",
+	["comms.placeholder"] = "Team message (Enter to send)",
+	["comms.quick.enemy"] = "Enemy spotted!",
+	["comms.quick.help"] = "Need help!",
+	["comms.quick.moving"] = "Moving out",
+	["comms.quick.hold"] = "Hold position",
+	["comms.trace_warning"] = "Your radio traffic was traced! Enemies have your position",
+	["comms.trace_detected"] = "Enemy radio traced: %s marked on your radar",
+}
+
+function Strings.AddLanguage(code, strings)
+	tables[code] = strings
+end
+
+function Strings.Get(key, ...)
+	local current = tables[Strings.Language] or tables[Strings.Fallback]
+	local text = current[key] or tables[Strings.Fallback][key]
+	if not text then
+		return key -- chiave mancante: la mostriamo così si nota subito
+	end
+	if select("#", ...) > 0 then
+		local ok, result = pcall(string.format, text, ...)
+		if ok then
+			return result
+		end
+	end
+	return text
+end
+
+return Strings
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="ModuleScript" referent="RBX00000000000000000000000000000050">
+			<Properties>
+				<string name="Name">WeaponConfig</string>
+				<ProtectedString name="Source"><![CDATA[-- ModuleScript: ReplicatedStorage > WeaponConfig  (sostituisce la versione precedente)
+-- I nomi mostrati sono in Strings ("weapon.<chiave>")
+-- Slot = Primary / Secondary / Melee
+-- Weight = kg dell'arma, MagWeight = kg di un caricatore pieno, Mobility = moltiplicatore di velocità
+-- Infinite = nessuna munizione (arma da mischia)
+-- Spread = dispersione in gradi, Pellets = proiettili per colpo
+
+local WeaponConfig = {
+	Pistola = {
+		Slot = "Secondary",
+		Damage = 18, HeadshotMultiplier = 1.8, FireRate = 0.30,
+		MagSize = 12, ReloadTime = 1.4, Range = 250, Pellets = 1, Spread = 0.4, Auto = false,
+		Weight = 0.8, MagWeight = 0.2, Mobility = 1.0,
+	},
+	Coltello = {
+		Slot = "Melee",
+		Damage = 40, HeadshotMultiplier = 1.5, FireRate = 0.6,
+		MagSize = 1, ReloadTime = 0, Range = 7, Pellets = 1, Spread = 0, Auto = false,
+		Infinite = true,
+		Weight = 0.4, MagWeight = 0, Mobility = 1.0,
+	},
+	SMGLeggera = {
+		Slot = "Primary",
+		Damage = 9, HeadshotMultiplier = 1.4, FireRate = 0.07,
+		MagSize = 25, ReloadTime = 1.6, Range = 150, Pellets = 1, Spread = 2.0, Auto = true,
+		Weight = 2.0, MagWeight = 0.35, Mobility = 1.0,
+	},
+	SMG = {
+		Slot = "Primary",
+		Damage = 11, HeadshotMultiplier = 1.5, FireRate = 0.08,
+		MagSize = 30, ReloadTime = 1.8, Range = 180, Pellets = 1, Spread = 1.6, Auto = true,
+		Weight = 2.2, MagWeight = 0.4, Mobility = 1.0,
+	},
+	Fucile = {
+		Slot = "Primary",
+		Damage = 20, HeadshotMultiplier = 1.7, FireRate = 0.11,
+		MagSize = 30, ReloadTime = 2.2, Range = 400, Pellets = 1, Spread = 0.9, Auto = true,
+		Weight = 4.5, MagWeight = 0.8, Mobility = 0.97,
+	},
+	Pompa = {
+		Slot = "Primary",
+		Damage = 12, HeadshotMultiplier = 1.3, FireRate = 0.9,
+		MagSize = 6, ReloadTime = 2.8, Range = 70, Pellets = 8, Spread = 4, Auto = false,
+		Weight = 4.0, MagWeight = 0.5, Mobility = 0.97,
+	},
+	Cecchino = {
+		Slot = "Primary",
+		Damage = 85, HeadshotMultiplier = 2.0, FireRate = 1.4,
+		MagSize = 5, ReloadTime = 3.0, Range = 1200, Pellets = 1, Spread = 0, Auto = false,
+		Weight = 6.0, MagWeight = 0.6, Mobility = 0.9,
+	},
+	LMG = {
+		Slot = "Primary",
+		Damage = 16, HeadshotMultiplier = 1.4, FireRate = 0.09,
+		MagSize = 100, ReloadTime = 4.5, Range = 350, Pellets = 1, Spread = 1.3, Auto = true,
+		Weight = 9.0, MagWeight = 1.2, Mobility = 0.85,
+	},
+}
+
+return WeaponConfig
+]]></ProtectedString>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="ServerScriptService" referent="RBX00000000000000000000000000000059">
+		<Properties>
+			<string name="Name">ServerScriptService</string>
+		</Properties>
+		<Item class="ModuleScript" referent="RBX00000000000000000000000000000052">
+			<Properties>
+				<string name="Name">BotService</string>
+				<ProtectedString name="Source"><![CDATA[-- ModuleScript: ServerScriptService > BotService
+-- Bot che completano le squadre incomplete. Sono personaggi creati dal server con una IA semplice:
+-- cercano nemici (giocatori e bot di altre squadre), li inseguono, sparano con le stesse armi e
+-- regole dei giocatori (armatura, usura, niente fuoco amico), si curano, restano nella zona sicura
+-- e, se c'è un giocatore umano nella loro squadra, lo seguono. Alla morte lasciano il loot.
+--
+-- Uso da MatchManager:
+--   local bot = BotService.Spawn({ team = team, position = Vector3, onDied = function(bot) end })
+--   BotService.CleanupAll()
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local PathfindingService = game:GetService("PathfindingService")
+local Workspace = game:GetService("Workspace")
+local Debris = game:GetService("Debris")
+local CollectionService = game:GetService("CollectionService")
+
+local WeaponConfig = require(ReplicatedStorage:WaitForChild("WeaponConfig"))
+local EquipmentConfig = require(ReplicatedStorage:WaitForChild("EquipmentConfig"))
+local PlayerState = require(script.Parent:WaitForChild("PlayerState"))
+
+local BotService = {}
+
+-- ===== Regolazioni (cambia questi numeri per rendere i bot più facili o più difficili) =====
+local CONFIG = {
+	Health = 100,
+	WalkSpeed = 13, -- in esplorazione
+	CombatSpeed = 11, -- durante gli scontri
+	DetectRange = 140, -- distanza massima a cui notano un nemico (serve anche la visuale libera)
+	ReactionTime = 0.7, -- secondi tra quando vedono un nemico e il primo colpo
+	ExtraSpread = 2.5, -- gradi di imprecisione in più rispetto a un giocatore
+	DamageMultiplier = 0.7, -- danno rispetto a un giocatore
+	FireRateMultiplier = 1.4, -- >1 = sparano più lentamente
+	BurstMin = 3, BurstMax = 7, -- colpi per raffica con le armi automatiche
+	PauseMin = 0.3, PauseMax = 0.8, -- pausa tra due raffiche
+	PrimaryChoices = { "Fucile", "SMG", "SMGLeggera", "Pompa" },
+	ArmorChoices = { "Light", "Medium", "Medium", "Heavy" },
+	PrimaryMags = 4,
+	SecondaryMags = 2,
+	Medikits = 1,
+	HealBelow = 45, -- si curano sotto questi HP, se nessun nemico li vede
+	FollowDistance = 25, -- distanza a cui seguono un compagno umano
+	ThinkInterval = 0.2, -- ogni quanto decidono cosa fare
+	PathInterval = 2, -- secondi minimi tra due calcoli di percorso
+	LoseTargetAfter = 4, -- dopo quanti secondi senza vederlo abbandonano l'inseguimento
+	DespawnDelay = 4, -- secondi prima che il corpo sparisca
+}
+BotService.Config = CONFIG
+
+local AGENT = { AgentRadius = 2, AgentHeight = 5, AgentCanJump = true, WaypointSpacing = 6 }
+
+local bots = {} -- [model] = bot (solo quelli vivi)
+local allModels = {} -- [model] = true (anche i morti, per la pulizia)
+local counter = 0
+
+-- ===== Utilità =====
+
+local function zoneInfo()
+	local cx = Workspace:GetAttribute("MapCenterX") or 0
+	local cz = Workspace:GetAttribute("MapCenterZ") or 0
+	local radius = Workspace:GetAttribute("MapRadius") or 400
+	local zone = Workspace:FindFirstChild("SafeZone")
+	if zone then
+		radius = zone.Size.Y / 2
+	end
+	return cx, cz, radius
+end
+
+local function groundPoint(x, z)
+	local result = Workspace:Raycast(Vector3.new(x, 400, z), Vector3.new(0, -800, 0))
+	if result then
+		return result.Position + Vector3.new(0, 3, 0)
+	end
+	return Vector3.new(x, 5, z)
+end
+
+local function flatDistance(a, b)
+	return Vector3.new(a.X - b.X, 0, a.Z - b.Z).Magnitude
+end
+
+local function newSlot(name, mags)
+	local cfg = WeaponConfig[name]
+	return {
+		name = name,
+		ammo = cfg.MagSize,
+		reserve = cfg.Infinite and 0 or mags * cfg.MagSize,
+	}
+end
+
+local function activeSlot(bot)
+	return bot.state.slots[bot.active]
+end
+
+-- ===== Creazione del personaggio =====
+
+local function createRig(color)
+	local description = Instance.new("HumanoidDescription")
+	description.TorsoColor = color
+	description.LeftArmColor = color
+	description.RightArmColor = color
+	description.LeftLegColor = Color3.fromRGB(40, 44, 52)
+	description.RightLegColor = Color3.fromRGB(40, 44, 52)
+	local ok, model = pcall(function()
+		return Players:CreateHumanoidModelFromDescription(description, Enum.HumanoidRigType.R15)
+	end)
+	if ok and model then
+		return model
+	end
+	warn("BotService: impossibile creare il personaggio del bot")
+	return nil
+end
+
+-- ===== Danni =====
+
+-- Come PlayerState.ApplyDamage, ma per i bot. Ritorna il danno finale dopo l'armatura.
+function BotService.ApplyDamage(model, rawDamage)
+	local bot = bots[model]
+	if not bot then
+		return rawDamage
+	end
+	if os.clock() < bot.healUntil then
+		bot.healUntil = 0 -- un colpo interrompe la cura
+	end
+	local state = bot.state
+	local armor = EquipmentConfig.Armors[state.armor]
+	if armor.Protection > 0 and state.armorIntegrity > 0 then
+		local effective = armor.Protection * (state.armorIntegrity / armor.Durability)
+		state.armorIntegrity = math.max(0, state.armorIntegrity - rawDamage * EquipmentConfig.ArmorWearPerDamage)
+		return rawDamage * (1 - effective)
+	end
+	return rawDamage
+end
+
+function BotService.IsBot(model)
+	return bots[model] ~= nil
+end
+
+function BotService.TeamOf(model)
+	local bot = bots[model]
+	return bot and bot.team or nil
+end
+
+local function applyHit(bot, cfg, result)
+	local part = result.Instance
+	local model = part:FindFirstAncestorOfClass("Model")
+	local humanoid = model and model:FindFirstChildOfClass("Humanoid")
+	if not humanoid or humanoid.Health <= 0 then
+		return
+	end
+
+	local damage = cfg.Damage * CONFIG.DamageMultiplier
+	if part.Name == "Head" then
+		damage *= cfg.HeadshotMultiplier
+	end
+
+	local victim = Players:GetPlayerFromCharacter(model)
+	if victim then
+		if victim.Team == bot.team then
+			return -- niente fuoco amico
+		end
+		damage = PlayerState.ApplyDamage(victim, damage)
+	else
+		local other = bots[model]
+		if not other or other.team == bot.team then
+			return
+		end
+		damage = BotService.ApplyDamage(model, damage)
+	end
+
+	humanoid:SetAttribute("LastAttacker", nil)
+	humanoid:SetAttribute("LastAttackerName", bot.name)
+	humanoid:TakeDamage(damage)
+end
+
+-- ===== Sparo =====
+
+local function tracer(from, to)
+	local length = (to - from).Magnitude
+	if length < 1 then
+		return
+	end
+	local part = Instance.new("Part")
+	part.Anchored = true
+	part.CanCollide = false
+	part.CanQuery = false
+	part.CanTouch = false
+	part.CastShadow = false
+	part.Material = Enum.Material.Neon
+	part.Color = Color3.fromRGB(255, 220, 120)
+	part.Size = Vector3.new(0.12, 0.12, length)
+	part.CFrame = CFrame.lookAt(from, to) * CFrame.new(0, 0, -length / 2)
+	part.Parent = Workspace
+	Debris:AddItem(part, 0.06)
+end
+
+local function fire(bot, cfg)
+	local head = bot.model:FindFirstChild("Head") or bot.root
+	local origin = head.Position
+	local toTarget = bot.targetRoot.Position - origin
+	if toTarget.Magnitude < 0.1 then
+		return
+	end
+	local baseDirection = toTarget.Unit
+
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = { bot.model }
+
+	local spread = math.rad(cfg.Spread + CONFIG.ExtraSpread)
+	for pellet = 1, cfg.Pellets do
+		local offset = CFrame.Angles((math.random() - 0.5) * 2 * spread, (math.random() - 0.5) * 2 * spread, 0)
+		local direction = (CFrame.lookAt(Vector3.zero, baseDirection) * offset).LookVector
+		local result = Workspace:Raycast(origin, direction * cfg.Range, params)
+		if pellet == 1 then
+			tracer(origin, result and result.Position or origin + direction * cfg.Range)
+		end
+		if result then
+			applyHit(bot, cfg, result)
+		end
+	end
+end
+
+local function tryShoot(bot, now)
+	if now < bot.reloadUntil or now < bot.pauseUntil or now < bot.nextShot then
+		return
+	end
+	if now - bot.targetSince < CONFIG.ReactionTime then
+		return
+	end
+
+	local slot = activeSlot(bot)
+	local cfg = WeaponConfig[slot.name]
+	local distance = (bot.targetRoot.Position - bot.root.Position).Magnitude
+	if distance > cfg.Range * 0.9 then
+		return
+	end
+
+	if not cfg.Infinite and slot.ammo <= 0 then
+		if slot.reserve > 0 then
+			-- ricarica: il caricatore si riempie subito, ma non può sparare finché non finisce il tempo
+			local moved = math.min(cfg.MagSize, slot.reserve)
+			slot.ammo = moved
+			slot.reserve -= moved
+			bot.reloadUntil = now + cfg.ReloadTime
+		elseif bot.active == "Primary" then
+			bot.active = "Secondary"
+			bot.reloadUntil = now + 0.5
+		elseif bot.active == "Secondary" then
+			bot.active = "Melee"
+			bot.reloadUntil = now + 0.4
+		end
+		return
+	end
+
+	bot.nextShot = now + cfg.FireRate * CONFIG.FireRateMultiplier
+	if not cfg.Infinite then
+		slot.ammo -= 1
+	end
+	if cfg.Auto then
+		if bot.burstLeft <= 0 then
+			bot.burstLeft = math.random(CONFIG.BurstMin, CONFIG.BurstMax)
+		end
+		bot.burstLeft -= 1
+		if bot.burstLeft <= 0 then
+			bot.pauseUntil = now + CONFIG.PauseMin + math.random() * (CONFIG.PauseMax - CONFIG.PauseMin)
+		end
+	end
+	fire(bot, cfg)
+end
+
+-- ===== Percorsi =====
+
+local function requestPath(bot, goal, now)
+	if bot.pathBusy or now < bot.nextPath then
+		return
+	end
+	bot.pathBusy = true
+	bot.nextPath = now + CONFIG.PathInterval
+	bot.pathGoal = goal
+	task.spawn(function()
+		local path = PathfindingService:CreatePath(AGENT)
+		local ok = pcall(function()
+			path:ComputeAsync(bot.root.Position, goal)
+		end)
+		if ok and path.Status == Enum.PathStatus.Success then
+			bot.waypoints = path:GetWaypoints()
+			bot.wpIndex = 2 -- il primo punto è dove si trova già
+		else
+			bot.waypoints = nil
+			bot.goal = nil -- obiettivo irraggiungibile: ne sceglierà un altro
+			bot.pathGoal = nil
+		end
+		bot.pathBusy = false
+	end)
+end
+
+local function followPath(bot, goal)
+	local humanoid = bot.humanoid
+	local waypoints = bot.waypoints
+	if waypoints and bot.wpIndex <= #waypoints then
+		local waypoint = waypoints[bot.wpIndex]
+		if flatDistance(waypoint.Position, bot.root.Position) < 4 then
+			bot.wpIndex += 1
+			waypoint = waypoints[bot.wpIndex]
+		end
+		if waypoint then
+			if waypoint.Action == Enum.PathWaypointAction.Jump then
+				humanoid.Jump = true
+			end
+			humanoid:MoveTo(waypoint.Position)
+			return
+		end
+	end
+	humanoid:MoveTo(goal)
+end
+
+-- ===== Decisioni =====
+
+local function nearestHumanMate(bot)
+	local best, bestDistance = nil, math.huge
+	for _, plr in ipairs(Players:GetPlayers()) do
+		if plr.Team == bot.team and PlayerState.Get(plr) then
+			local root = plr.Character and plr.Character:FindFirstChild("HumanoidRootPart")
+			if root then
+				local distance = (root.Position - bot.root.Position).Magnitude
+				if distance < bestDistance then
+					best, bestDistance = root, distance
+				end
+			end
+		end
+	end
+	return best, bestDistance
+end
+
+local function candidates(bot)
+	local list = {}
+	local myPosition = bot.root.Position
+
+	for _, plr in ipairs(Players:GetPlayers()) do
+		if plr.Team ~= bot.team and PlayerState.Get(plr) then
+			local character = plr.Character
+			local root = character and character:FindFirstChild("HumanoidRootPart")
+			local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+			if root and humanoid and humanoid.Health > 0 then
+				local distance = (root.Position - myPosition).Magnitude
+				if distance <= CONFIG.DetectRange then
+					table.insert(list, { model = character, root = root, distance = distance })
+				end
+			end
+		end
+	end
+	for _, other in pairs(bots) do
+		if other ~= bot and other.team ~= bot.team and other.humanoid.Health > 0 then
+			local distance = (other.root.Position - myPosition).Magnitude
+			if distance <= CONFIG.DetectRange then
+				table.insert(list, { model = other.model, root = other.root, distance = distance })
+			end
+		end
+	end
+
+	table.sort(list, function(a, b)
+		return a.distance < b.distance
+	end)
+	return list
+end
+
+local function hasLineOfSight(bot, targetModel, targetRoot)
+	local head = bot.model:FindFirstChild("Head") or bot.root
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = { bot.model }
+	local origin = head.Position
+	local result = Workspace:Raycast(origin, targetRoot.Position - origin, params)
+	return result ~= nil and result.Instance:IsDescendantOf(targetModel)
+end
+
+local function roam(bot, now)
+	local humanoid = bot.humanoid
+	local position = bot.root.Position
+	local cx, cz, radius = zoneInfo()
+	local goal
+
+	if bot.target and bot.lastKnown and now - bot.lastSeen < CONFIG.LoseTargetAfter then
+		goal = bot.lastKnown -- insegue l'ultima posizione vista
+	elseif Vector2.new(position.X - cx, position.Z - cz).Magnitude > radius * 0.92 then
+		goal = groundPoint(cx, cz) -- fuori dalla zona sicura: torna verso il centro
+	else
+		local mate, mateDistance = nearestHumanMate(bot)
+		if mate then
+			if mateDistance <= CONFIG.FollowDistance then
+				humanoid:MoveTo(position) -- sta vicino al compagno
+				bot.wantsMove = false
+				return
+			end
+			goal = mate.Position
+		else
+			if not bot.goal or now >= bot.goalUntil or flatDistance(position, bot.goal) < 6 then
+				local angle = math.random() * math.pi * 2
+				local distance = math.sqrt(math.random()) * radius * 0.8
+				bot.goal = groundPoint(cx + math.cos(angle) * distance, cz + math.sin(angle) * distance)
+				bot.goalUntil = now + 25
+				bot.pathGoal = nil
+			end
+			goal = bot.goal
+		end
+	end
+
+	bot.wantsMove = true
+	if not bot.pathGoal or (bot.pathGoal - goal).Magnitude > 12 then
+		requestPath(bot, goal, now)
+	end
+	followPath(bot, goal)
+end
+
+local function combatMove(bot, now)
+	local humanoid = bot.humanoid
+	local cfg = WeaponConfig[activeSlot(bot).name]
+	local preferred = cfg.Infinite and 3 or math.clamp(cfg.Range * 0.35, 15, 70)
+
+	local toTarget = bot.targetRoot.Position - bot.root.Position
+	local flat = Vector3.new(toTarget.X, 0, toTarget.Z)
+	if flat.Magnitude < 0.1 then
+		return
+	end
+	local direction = flat.Unit
+	local right = direction:Cross(Vector3.yAxis)
+
+	if now >= bot.nextStrafe then
+		bot.strafeDir = -bot.strafeDir
+		bot.nextStrafe = now + 1 + math.random() * 1.5
+	end
+
+	local forward = 0
+	if flat.Magnitude > preferred + 10 then
+		forward = 1
+	elseif flat.Magnitude < preferred - 10 then
+		forward = -1
+	end
+	humanoid:MoveTo(bot.root.Position + direction * forward * 10 + right * bot.strafeDir * 8)
+	bot.wantsMove = false
+end
+
+local function checkStuck(bot, now)
+	if now - bot.lastMoveCheck < 1.5 then
+		return
+	end
+	local position = bot.root.Position
+	if bot.wantsMove and (position - bot.lastPos).Magnitude < 1 then
+		bot.humanoid.Jump = true
+		bot.goal = nil
+		bot.waypoints = nil
+		bot.pathGoal = nil
+	end
+	bot.lastPos = position
+	bot.lastMoveCheck = now
+end
+
+local function think(bot, now)
+	-- il peso (che cala man mano che spara) serve ai client per il rumore dei passi
+	bot.model:SetAttribute("Weight", math.floor(PlayerState.WeightOf(bot.state) * 10 + 0.5) / 10)
+
+	-- cura in corso
+	if bot.healUntil > 0 then
+		if now < bot.healUntil then
+			return
+		end
+		bot.healUntil = 0
+		bot.state.medikit -= 1
+		bot.humanoid.Health = math.min(bot.humanoid.MaxHealth, bot.humanoid.Health + EquipmentConfig.Medikit.Heal)
+	end
+
+	checkStuck(bot, now)
+
+	-- cerca un nemico visibile tra i 3 più vicini
+	local chosen = nil
+	local list = candidates(bot)
+	for index = 1, math.min(#list, 3) do
+		local candidate = list[index]
+		if hasLineOfSight(bot, candidate.model, candidate.root) then
+			chosen = candidate
+			break
+		end
+	end
+
+	if chosen then
+		if bot.target ~= chosen.model then
+			bot.target = chosen.model
+			bot.targetSince = now
+			bot.burstLeft = 0
+		end
+		bot.targetRoot = chosen.root
+		bot.lastKnown = chosen.root.Position
+		bot.lastSeen = now
+	elseif bot.target and now - bot.lastSeen > CONFIG.LoseTargetAfter then
+		bot.target = nil
+		bot.targetRoot = nil
+		bot.lastKnown = nil
+	end
+	bot.visible = chosen ~= nil
+
+	-- cura, se è ferito e nessuno lo vede
+	if not bot.visible
+		and bot.humanoid.Health < CONFIG.HealBelow
+		and bot.state.medikit > 0
+		and now - bot.lastSeen > 2
+	then
+		bot.healUntil = now + EquipmentConfig.Medikit.UseTime
+		bot.humanoid:MoveTo(bot.root.Position)
+		bot.wantsMove = false
+		return
+	end
+
+	if bot.visible then
+		bot.humanoid.WalkSpeed = CONFIG.CombatSpeed
+		combatMove(bot, now)
+	else
+		bot.humanoid.WalkSpeed = CONFIG.WalkSpeed
+		roam(bot, now)
+	end
+end
+
+-- Ogni frame: si gira verso il bersaglio e spara
+local function act(bot, now)
+	if now < bot.healUntil then
+		return
+	end
+	if bot.visible and bot.targetRoot and bot.targetRoot.Parent then
+		local position = bot.root.Position
+		local targetPosition = bot.targetRoot.Position
+		bot.humanoid.AutoRotate = false
+		local look = CFrame.lookAt(position, Vector3.new(targetPosition.X, position.Y, targetPosition.Z))
+		bot.root.CFrame = bot.root.CFrame:Lerp(look, 0.25)
+		tryShoot(bot, now)
+	else
+		bot.humanoid.AutoRotate = true
+	end
+end
+
+RunService.Heartbeat:Connect(function()
+	local now = os.clock()
+	for model, bot in pairs(bots) do
+		if bot.humanoid.Health > 0 and model.Parent then
+			if now >= bot.nextThink then
+				bot.nextThink = now + CONFIG.ThinkInterval + math.random() * 0.05
+				think(bot, now)
+			end
+			act(bot, now)
+		end
+	end
+end)
+
+-- ===== Creazione e pulizia =====
+
+-- params = { team = Team, position = Vector3, onDied = function(bot) }
+-- Ritorna il bot (con .model, .root, .humanoid, .team, .name) oppure nil se la creazione fallisce.
+function BotService.Spawn(params)
+	counter += 1
+	local team = params.team
+	local model = createRig(team.TeamColor.Color)
+	if not model then
+		return nil
+	end
+	local humanoid = model:FindFirstChildOfClass("Humanoid")
+	local root = model:FindFirstChild("HumanoidRootPart")
+	if not humanoid or not root then
+		model:Destroy()
+		return nil
+	end
+
+	model.Name = "Bot" .. counter
+	humanoid.DisplayName = "[BOT] " .. counter
+	humanoid.NameDisplayDistance = 40
+	humanoid.MaxHealth = CONFIG.Health
+	humanoid.Health = CONFIG.Health
+	humanoid.WalkSpeed = CONFIG.WalkSpeed
+	model:SetAttribute("IsBot", true)
+	model.Parent = Workspace
+	model:PivotTo(CFrame.new(params.position))
+	pcall(function()
+		root:SetNetworkOwner(nil) -- il server controlla il bot, nessun giocatore
+	end)
+	allModels[model] = true
+
+	local primaryName = CONFIG.PrimaryChoices[math.random(#CONFIG.PrimaryChoices)]
+	local armorName = CONFIG.ArmorChoices[math.random(#CONFIG.ArmorChoices)]
+	-- stessa forma dello stato dei giocatori, così il loot alla morte funziona uguale
+	local state = {
+		armor = armorName,
+		armorIntegrity = EquipmentConfig.Armors[armorName].Durability,
+		food = 1,
+		medikit = CONFIG.Medikits,
+		slots = {
+			Primary = newSlot(primaryName, CONFIG.PrimaryMags),
+			Secondary = newSlot("Pistola", CONFIG.SecondaryMags),
+			Melee = newSlot("Coltello", 0),
+		},
+	}
+
+	local bot = {
+		model = model,
+		humanoid = humanoid,
+		root = root,
+		team = team,
+		name = humanoid.DisplayName,
+		state = state,
+		active = "Primary",
+		onDied = params.onDied,
+		dead = false,
+
+		nextThink = 0,
+		nextShot = 0,
+		reloadUntil = 0,
+		pauseUntil = 0,
+		healUntil = 0,
+		burstLeft = 0,
+
+		target = nil,
+		targetRoot = nil,
+		targetSince = 0,
+		lastKnown = nil,
+		lastSeen = -math.huge,
+		visible = false,
+
+		strafeDir = 1,
+		nextStrafe = 0,
+		goal = nil,
+		goalUntil = 0,
+		waypoints = nil,
+		wpIndex = 1,
+		pathGoal = nil,
+		pathBusy = false,
+		nextPath = 0,
+		wantsMove = false,
+		lastPos = root.Position,
+		lastMoveCheck = os.clock(),
+	}
+	bots[model] = bot
+
+	-- tag e attributi letti da FootstepClient per i passi dei bot
+	CollectionService:AddTag(model, "Bot")
+	model:SetAttribute("Weight", math.floor(PlayerState.WeightOf(state) * 10 + 0.5) / 10)
+	model:SetAttribute("Sprinting", false)
+
+	humanoid.Died:Connect(function()
+		if bot.dead then
+			return
+		end
+		bot.dead = true
+		bots[model] = nil
+		PlayerState.NotifyDied(nil, state, root.Position) -- il LootService lascia a terra l'equipaggiamento
+		if bot.onDied then
+			bot.onDied(bot)
+		end
+		Debris:AddItem(model, CONFIG.DespawnDelay)
+	end)
+
+	return bot
+end
+
+function BotService.CleanupAll()
+	for model in pairs(allModels) do
+		if model.Parent then
+			model:Destroy()
+		end
+	end
+	table.clear(allModels)
+	table.clear(bots)
+end
+
+return BotService
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Script" referent="RBX00000000000000000000000000000053">
+			<Properties>
+				<string name="Name">CommsService</string>
+				<bool name="Disabled">false</bool>
+				<ProtectedString name="Source"><![CDATA[-- Script: ServerScriptService > CommsService
+-- Radio privata di squadra. Solo i compagni vedono i messaggi (filtrati da Roblox).
+-- Ogni trasmissione aumenta l'esposizione del segnale del team: se è troppa,
+-- la posizione di chi ha trasmesso viene segnata sul radar dei nemici.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TextService = game:GetService("TextService")
+local Workspace = game:GetService("Workspace")
+
+local CommsConfig = require(ReplicatedStorage:WaitForChild("CommsConfig"))
+local PlayerState = require(script.Parent:WaitForChild("PlayerState"))
+
+local announceRemote = ReplicatedStorage:WaitForChild("MatchRemotes"):WaitForChild("Announce")
+
+local remotes = Instance.new("Folder")
+remotes.Name = "CommsRemotes"
+remotes.Parent = ReplicatedStorage
+
+local function newRemote(name)
+	local remote = Instance.new("RemoteEvent")
+	remote.Name = name
+	remote.Parent = remotes
+	return remote
+end
+
+local sendRemote = newRemote("Send") -- client -> server: ("text", testo) oppure ("quick", id)
+local receiveRemote = newRemote("Receive") -- server -> compagni: (nomeMittente, tipo, contenuto)
+local exposureRemote = newRemote("Exposure") -- server -> compagni: valore 0..100
+local traceRemote = newRemote("TraceMark") -- server -> nemici: { Name, Color, Position }
+
+local quickSet = {}
+for _, id in ipairs(CommsConfig.QuickCalls) do
+	quickSet[id] = true
+end
+
+local teamData = {} -- [Team] = { exposure, lastTransmit, lastTrace, lastSent }
+local lastMessage = {} -- [player] = os.clock()
+
+local function getData(team)
+	local data = teamData[team]
+	if not data then
+		data = { exposure = 0, lastTransmit = 0, lastTrace = -math.huge, lastSent = -1 }
+		teamData[team] = data
+	end
+	return data
+end
+
+local function teamMembers(team)
+	local list = {}
+	for _, member in ipairs(Players:GetPlayers()) do
+		if member.Team == team then
+			table.insert(list, member)
+		end
+	end
+	return list
+end
+
+local function sendExposure(team, data)
+	local value = math.floor(data.exposure + 0.5)
+	if value == data.lastSent then
+		return
+	end
+	data.lastSent = value
+	for _, member in ipairs(teamMembers(team)) do
+		exposureRemote:FireClient(member, value)
+	end
+end
+
+-- Rivela (in modo approssimato) dove si trova chi ha trasmesso
+local function triggerTrace(sender, team, data)
+	local root = sender.Character and sender.Character:FindFirstChild("HumanoidRootPart")
+	if not root then
+		return
+	end
+
+	local angle = math.random() * math.pi * 2
+	local offset = math.random() * CommsConfig.TraceInaccuracy
+	local position = root.Position + Vector3.new(math.cos(angle) * offset, 0, math.sin(angle) * offset)
+	local mark = { Name = team.Name, Color = team.TeamColor.Color, Position = position }
+
+	for _, other in ipairs(Players:GetPlayers()) do
+		if other.Team == team then
+			announceRemote:FireClient(other, "comms.trace_warning")
+		elseif other.Team ~= nil and PlayerState.Get(other) then -- solo nemici ancora in vita
+			traceRemote:FireClient(other, mark)
+			announceRemote:FireClient(other, "comms.trace_detected", team.Name)
+		end
+	end
+
+	data.lastTrace = os.clock()
+	data.exposure = CommsConfig.PostTraceExposure
+end
+
+local function deliver(sender, team, kind, payload, filterResult)
+	for _, member in ipairs(teamMembers(team)) do
+		if kind == "quick" then
+			receiveRemote:FireClient(member, sender.Name, "quick", payload)
+		else
+			local ok, chat = pcall(filterResult.GetChatForUserAsync, filterResult, member.UserId)
+			if ok then
+				receiveRemote:FireClient(member, sender.Name, "text", chat)
+			end
+		end
+	end
+end
+
+sendRemote.OnServerEvent:Connect(function(player, kind, payload)
+	if Workspace:GetAttribute("MatchState") ~= "InMatch" then
+		return
+	end
+	local team = player.Team
+	if not team or not PlayerState.Get(player) then
+		return -- solo chi è vivo può trasmettere
+	end
+	if type(payload) ~= "string" then
+		return
+	end
+
+	local now = os.clock()
+	if now - (lastMessage[player] or 0) < CommsConfig.MessageCooldown then
+		return
+	end
+
+	local cost
+	local text
+	if kind == "quick" then
+		if not quickSet[payload] then
+			return
+		end
+		cost = CommsConfig.QuickCost
+	elseif kind == "text" then
+		text = payload:match("^%s*(.-)%s*$")
+		local length = utf8.len(text)
+		if not length or length < 1 or length > CommsConfig.MaxMessageLength then
+			return
+		end
+		cost = CommsConfig.TextBaseCost + length * CommsConfig.TextCostPerChar
+	else
+		return
+	end
+	lastMessage[player] = now
+
+	-- esposizione: si aggiorna subito, anche se il filtro del testo richiede tempo
+	local data = getData(team)
+	data.exposure = math.min(CommsConfig.MaxExposure, data.exposure + cost)
+	data.lastTransmit = now
+	if data.exposure >= CommsConfig.TraceThreshold and now - data.lastTrace >= CommsConfig.TraceCooldown then
+		triggerTrace(player, team, data)
+	end
+	sendExposure(team, data)
+
+	-- consegna ai compagni
+	if kind == "quick" then
+		deliver(player, team, "quick", payload)
+	else
+		task.spawn(function()
+			local ok, filterResult = pcall(TextService.FilterStringAsync, TextService, text, player.UserId)
+			if ok then
+				deliver(player, team, "text", text, filterResult)
+			end
+		end)
+	end
+end)
+
+-- Cala l'esposizione col silenzio e pulisce i team finiti
+task.spawn(function()
+	while true do
+		task.wait(1)
+		local now = os.clock()
+		for team, data in pairs(teamData) do
+			if not team.Parent then
+				teamData[team] = nil
+			else
+				if data.exposure > 0 and now - data.lastTransmit > CommsConfig.DecayDelay then
+					data.exposure = math.max(0, data.exposure - CommsConfig.DecayPerSecond)
+				end
+				sendExposure(team, data)
+			end
+		end
+	end
+end)
+
+Players.PlayerRemoving:Connect(function(player)
+	lastMessage[player] = nil
+end)
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Script" referent="RBX00000000000000000000000000000054">
+			<Properties>
+				<string name="Name">LoadoutService</string>
+				<bool name="Disabled">false</bool>
+				<ProtectedString name="Source"><![CDATA[-- Script: ServerScriptService > LoadoutService
+-- Scelta dell'equipaggiamento (solo in lobby), stato allo spawn, sprint con stamina,
+-- uso di cibo e medikit.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+
+local EquipmentConfig = require(ReplicatedStorage:WaitForChild("EquipmentConfig"))
+local PlayerState = require(script.Parent:WaitForChild("PlayerState"))
+
+local remotes = Instance.new("Folder")
+remotes.Name = "LoadoutRemotes"
+remotes.Parent = ReplicatedStorage
+
+local function newRemote(name)
+	local remote = Instance.new("RemoteEvent")
+	remote.Name = name
+	remote.Parent = remotes
+	return remote
+end
+
+local setLoadoutRemote = newRemote("SetLoadout")
+local resultRemote = newRemote("LoadoutResult")
+local sprintRemote = newRemote("Sprint")
+local useItemRemote = newRemote("UseItem")
+
+local function humanoidOf(player)
+	local character = player.Character
+	return character and character:FindFirstChildOfClass("Humanoid")
+end
+
+-- ===== Scelta equipaggiamento =====
+setLoadoutRemote.OnServerEvent:Connect(function(player, loadout)
+	if Workspace:GetAttribute("MatchState") == "InMatch" then
+		resultRemote:FireClient(player, false, "loadout.only_in_lobby")
+		return
+	end
+
+	local ok, err, a, b = PlayerState.SetChosenLoadout(player, loadout)
+	if not ok then
+		resultRemote:FireClient(player, false, err, a, b)
+		return
+	end
+
+	-- in lobby lo applichiamo subito, così si può provare
+	local humanoid = humanoidOf(player)
+	if humanoid and humanoid.Health > 0 then
+		PlayerState.Spawn(player)
+	end
+	resultRemote:FireClient(player, true, "loadout.confirmed")
+end)
+
+-- ===== Sprint =====
+sprintRemote.OnServerEvent:Connect(function(player, wanted)
+	if type(wanted) ~= "boolean" then
+		return
+	end
+	PlayerState.SetSprint(player, wanted)
+end)
+
+-- ===== Cibo e medikit =====
+useItemRemote.OnServerEvent:Connect(function(player, item)
+	local state = PlayerState.Get(player)
+	local humanoid = humanoidOf(player)
+	if not state or not humanoid or humanoid.Health <= 0 then
+		return
+	end
+	if state.busy or state.reloading then
+		return
+	end
+
+	local spec
+	if item == "Food" then
+		if state.food <= 0 or state.stamina >= EquipmentConfig.MaxStamina - 1 then
+			return
+		end
+		spec = EquipmentConfig.Food
+	elseif item == "Medikit" then
+		-- regola: i medikit non si usano durante lo sprint
+		if state.medikit <= 0 or state.sprinting or humanoid.Health >= humanoid.MaxHealth then
+			return
+		end
+		spec = EquipmentConfig.Medikit
+	else
+		return
+	end
+
+	state.sprinting = false
+	state.busy = true
+	state.useId += 1
+	local myUseId = state.useId
+	PlayerState.Refresh(player) -- applica il rallentamento
+
+	task.delay(spec.UseTime, function()
+		-- annullato se il giocatore è morto, ha ricevuto un colpo o è rinato
+		if PlayerState.Get(player) ~= state or state.useId ~= myUseId or not state.busy then
+			return
+		end
+		state.busy = false
+
+		local hum = humanoidOf(player)
+		if hum and hum.Health > 0 then
+			if item == "Food" then
+				state.food -= 1
+				state.stamina = math.min(EquipmentConfig.MaxStamina, state.stamina + spec.Stamina)
+				state.regenBoostUntil = os.clock() + spec.RegenBoostTime
+			else
+				state.medikit -= 1
+				hum.Health = math.min(hum.MaxHealth, hum.Health + spec.Heal)
+			end
+		end
+		PlayerState.Refresh(player)
+		player:SetAttribute("Stamina", math.floor(state.stamina + 0.5))
+	end)
+end)
+
+-- ===== Stamina =====
+task.spawn(function()
+	local last = os.clock()
+	while true do
+		task.wait(0.2)
+		local now = os.clock()
+		local dt = now - last
+		last = now
+
+		for player, state in pairs(PlayerState.All()) do
+			local humanoid = humanoidOf(player)
+			if humanoid and humanoid.Health > 0 then
+				if state.sprinting then
+					if humanoid.MoveDirection.Magnitude > 0.1 then
+						state.stamina -= EquipmentConfig.StaminaDrain * state.tier.StaminaCost * dt
+						if state.stamina <= 0 then
+							state.stamina = 0
+							PlayerState.SetSprint(player, false)
+						end
+					end
+				else
+					local boost = (now < state.regenBoostUntil) and EquipmentConfig.Food.RegenBoost or 1
+					state.stamina = math.min(EquipmentConfig.MaxStamina, state.stamina + EquipmentConfig.StaminaRegen * boost * dt)
+				end
+				player:SetAttribute("Stamina", math.floor(state.stamina + 0.5))
+			end
+		end
+	end
+end)
+
+-- ===== Spawn e morte =====
+local function onCharacterAdded(player, character)
+	local humanoid = character:WaitForChild("Humanoid")
+	local state = PlayerState.Spawn(player)
+	humanoid.Died:Connect(function()
+		if PlayerState.Get(player) == state then
+			local root = character:FindFirstChild("HumanoidRootPart")
+			PlayerState.NotifyDied(player, state, root and root.Position) -- per il loot a terra
+			PlayerState.Clear(player)
+		end
+	end)
+end
+
+local function setupPlayer(player)
+	player.CharacterAdded:Connect(function(character)
+		onCharacterAdded(player, character)
+	end)
+	if player.Character then
+		task.spawn(onCharacterAdded, player, player.Character)
+	end
+end
+
+Players.PlayerAdded:Connect(setupPlayer)
+for _, player in ipairs(Players:GetPlayers()) do
+	setupPlayer(player)
+end
+
+Players.PlayerRemoving:Connect(function(player)
+	PlayerState.Clear(player, true)
+end)
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Script" referent="RBX00000000000000000000000000000055">
+			<Properties>
+				<string name="Name">LootService</string>
+				<bool name="Disabled">false</bool>
+				<ProtectedString name="Source"><![CDATA[-- Script: ServerScriptService > LootService
+-- Loot a terra: chi muore lascia armi, armatura, cibo, medikit e munizioni.
+-- Si raccoglie con il tasto del ProximityPrompt (E). Il peso massimo vale sempre:
+-- se sei troppo carico devi lasciare qualcosa (tasto X) o rinunciare all'oggetto.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+local Debris = game:GetService("Debris")
+
+local Config = require(ReplicatedStorage:WaitForChild("WeaponConfig"))
+local EquipmentConfig = require(ReplicatedStorage:WaitForChild("EquipmentConfig"))
+local Strings = require(ReplicatedStorage:WaitForChild("Strings"))
+local PlayerState = require(script.Parent:WaitForChild("PlayerState"))
+
+local announceRemote = ReplicatedStorage:WaitForChild("MatchRemotes"):WaitForChild("Announce")
+
+local LOOT_LIFETIME = 300 -- secondi prima che un oggetto sparisca
+local EPS = 1e-6
+
+local remotes = Instance.new("Folder")
+remotes.Name = "LootRemotes"
+remotes.Parent = ReplicatedStorage
+
+local dropRemote = Instance.new("RemoteEvent")
+dropRemote.Name = "DropItem"
+dropRemote.Parent = remotes
+
+local lootFolder = Instance.new("Folder")
+lootFolder.Name = "LootItems"
+lootFolder.Parent = Workspace
+
+local ITEM_COLORS = {
+	Weapon = Color3.fromRGB(255, 150, 40),
+	Armor = Color3.fromRGB(80, 150, 255),
+	Food = Color3.fromRGB(90, 220, 110),
+	Medikit = Color3.fromRGB(255, 80, 80),
+	Ammo = Color3.fromRGB(255, 220, 70),
+}
+
+-- Oggetti: { type = "Weapon", name, ammo } | { type = "Armor", name, integrity }
+--          { type = "Food", count } | { type = "Medikit", count } | { type = "Ammo", weapon, rounds }
+
+local function roundWeight(cfg)
+	if cfg.Infinite or cfg.MagSize <= 0 then
+		return 0
+	end
+	return cfg.MagWeight / cfg.MagSize
+end
+
+local function itemLabel(item)
+	if item.type == "Weapon" then
+		return Strings.Get("weapon." .. item.name)
+	elseif item.type == "Armor" then
+		return Strings.Get("loot.armor_label", Strings.Get("armor." .. item.name), item.integrity)
+	elseif item.type == "Food" then
+		return Strings.Get("loot.food", item.count)
+	elseif item.type == "Medikit" then
+		return Strings.Get("loot.medkit", item.count)
+	end
+	return Strings.Get("loot.ammo", Strings.Get("weapon." .. item.weapon), item.rounds)
+end
+
+-- manda al client una chiave di Strings (+ argomenti): il client la traduce
+local function notify(player, key, ...)
+	announceRemote:FireClient(player, key, ...)
+end
+
+local function groundPoint(position)
+	local origin = position + Vector3.new(0, 3, 0)
+	local result = Workspace:Raycast(origin, Vector3.new(0, -40, 0))
+	if result then
+		return result.Position + Vector3.new(0, 0.7, 0)
+	end
+	return position
+end
+
+local tryPickup -- definita sotto
+
+local function spawnItem(position, item)
+	local angle = math.random() * math.pi * 2
+	local distance = 1.5 + math.random() * 2
+	local target = groundPoint(position + Vector3.new(math.cos(angle) * distance, 0, math.sin(angle) * distance))
+
+	local part = Instance.new("Part")
+	part.Name = "Loot"
+	part.Size = Vector3.new(1.2, 1.2, 1.2)
+	part.Anchored = true
+	part.CanCollide = false
+	part.Material = Enum.Material.Neon
+	part.Color = ITEM_COLORS[item.type]
+	part.CFrame = CFrame.new(target) * CFrame.Angles(0, angle, 0)
+
+	local billboard = Instance.new("BillboardGui")
+	billboard.Size = UDim2.fromOffset(190, 24)
+	billboard.StudsOffset = Vector3.new(0, 1.6, 0)
+	billboard.MaxDistance = 60
+	billboard.AlwaysOnTop = true
+	billboard.Parent = part
+
+	local text = Instance.new("TextLabel")
+	text.Size = UDim2.fromScale(1, 1)
+	text.BackgroundTransparency = 1
+	text.TextColor3 = ITEM_COLORS[item.type]
+	text.TextStrokeTransparency = 0.3
+	text.Font = Enum.Font.GothamBold
+	text.TextSize = 14
+	text.Text = itemLabel(item)
+	text.Parent = billboard
+
+	local prompt = Instance.new("ProximityPrompt")
+	prompt.ActionText = Strings.Get("loot.pickup_action")
+	prompt.ObjectText = itemLabel(item)
+	prompt.HoldDuration = 0.3
+	prompt.MaxActivationDistance = 8
+	prompt.RequiresLineOfSight = false
+	prompt.Parent = part
+
+	prompt.Triggered:Connect(function(player)
+		tryPickup(player, part, item, text, prompt)
+	end)
+
+	part.Parent = lootFolder
+	Debris:AddItem(part, LOOT_LIFETIME)
+	return part
+end
+
+-- Aggiunge munizioni di scorta rispettando peso e limite di caricatori. Ritorna i colpi aggiunti.
+local function addAmmo(state, weaponName, rounds)
+	local cfg = Config[weaponName]
+	if not cfg or cfg.Infinite then
+		return 0
+	end
+	local slot = state.slots[cfg.Slot]
+	if slot.name ~= weaponName then
+		return 0
+	end
+	local rw = roundWeight(cfg)
+	local maxMags = (cfg.Slot == "Primary") and EquipmentConfig.MaxPrimaryMags or EquipmentConfig.MaxSecondaryMags
+	local byCap = maxMags * cfg.MagSize - slot.reserve
+	local byWeight = math.floor((EquipmentConfig.MaxWeight - PlayerState.WeightOf(state)) / rw + EPS)
+	local n = math.min(rounds, byCap, byWeight)
+	if n <= 0 then
+		return 0
+	end
+	slot.reserve += n
+	return n
+end
+
+local function finishPickup(player, part, label)
+	PlayerState.Refresh(player)
+	PlayerState.RequestAmmoSync(player)
+	notify(player, "loot.picked_up", label)
+	if part and part.Parent and not part:GetAttribute("Keep") then
+		part:Destroy()
+	end
+end
+
+function tryPickup(player, part, item, textLabel, prompt)
+	if not part.Parent then
+		return
+	end
+	local state = PlayerState.Get(player)
+	local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+	if not state or state.busy or not root then
+		return
+	end
+
+	local weight = PlayerState.WeightOf(state)
+	local max = EquipmentConfig.MaxWeight
+	local tooHeavy = "loot.too_heavy" -- chiave di Strings
+	local label = itemLabel(item)
+
+	if item.type == "Weapon" then
+		local cfg = Config[item.name]
+		local slot = state.slots[cfg.Slot]
+
+		if slot.name == item.name then
+			-- stessa arma: i colpi nel caricatore diventano munizioni di scorta
+			local taken = addAmmo(state, item.name, item.ammo)
+			if taken == 0 then
+				notify(player, tooHeavy)
+				return
+			end
+			part:SetAttribute("Keep", true)
+			item.ammo -= taken
+			if item.ammo <= 0 then
+				part:SetAttribute("Keep", nil)
+			else
+				-- resta a terra con meno colpi
+				textLabel.Text = itemLabel(item)
+				prompt.ObjectText = itemLabel(item)
+			end
+			finishPickup(player, part, Strings.Get("loot.rounds", taken))
+			return
+		end
+
+		local oldCfg = Config[slot.name]
+		local oldWeight = oldCfg.Weight + (slot.ammo + slot.reserve) * roundWeight(oldCfg)
+		local newWeight = cfg.Weight + item.ammo * roundWeight(cfg)
+		if weight - oldWeight + newWeight > max + EPS then
+			notify(player, tooHeavy)
+			return
+		end
+
+		-- l'arma sostituita (con le sue munizioni) cade a terra
+		local position = root.Position
+		spawnItem(position, { type = "Weapon", name = slot.name, ammo = slot.ammo })
+		if slot.reserve > 0 then
+			spawnItem(position, { type = "Ammo", weapon = slot.name, rounds = slot.reserve })
+		end
+		slot.name = item.name
+		slot.ammo = item.ammo
+		slot.reserve = 0
+		state.reloadId += 1 -- annulla una ricarica in corso
+		state.reloading = false
+		finishPickup(player, part, label)
+
+	elseif item.type == "Armor" then
+		local newArmor = EquipmentConfig.Armors[item.name]
+		local oldArmor = EquipmentConfig.Armors[state.armor]
+		if weight - oldArmor.Weight + newArmor.Weight > max + EPS then
+			notify(player, tooHeavy)
+			return
+		end
+		if state.armor ~= "Nessuna" and state.armorIntegrity > 0 then
+			spawnItem(root.Position, {
+				type = "Armor",
+				name = state.armor,
+				integrity = math.floor(state.armorIntegrity + 0.5),
+			})
+		end
+		state.armor = item.name
+		state.armorIntegrity = item.integrity
+		finishPickup(player, part, label)
+
+	elseif item.type == "Food" or item.type == "Medikit" then
+		local spec = (item.type == "Food") and EquipmentConfig.Food or EquipmentConfig.Medikit
+		local field = (item.type == "Food") and "food" or "medikit"
+		local byWeight = math.floor((max - weight) / spec.Weight + EPS)
+		local n = math.min(item.count, byWeight, spec.Max - state[field])
+		if n <= 0 then
+			notify(player, tooHeavy)
+			return
+		end
+		state[field] += n
+		item.count -= n
+		if item.count > 0 then
+			part:SetAttribute("Keep", true)
+			textLabel.Text = itemLabel(item)
+			prompt.ObjectText = itemLabel(item)
+		else
+			part:SetAttribute("Keep", nil)
+		end
+		finishPickup(player, part, itemLabel({ type = item.type, count = n }))
+
+	elseif item.type == "Ammo" then
+		local taken = addAmmo(state, item.weapon, item.rounds)
+		if taken == 0 then
+			local cfg = Config[item.weapon]
+			if state.slots[cfg.Slot].name ~= item.weapon then
+				notify(player, "loot.no_compatible")
+			else
+				notify(player, tooHeavy)
+			end
+			return
+		end
+		item.rounds -= taken
+		if item.rounds > 0 then
+			part:SetAttribute("Keep", true)
+			textLabel.Text = itemLabel(item)
+			prompt.ObjectText = itemLabel(item)
+		else
+			part:SetAttribute("Keep", nil)
+		end
+		finishPickup(player, part, Strings.Get("loot.rounds", taken))
+	end
+end
+
+-- ===== Loot alla morte =====
+PlayerState.OnDied:Connect(function(_, state, position)
+	if Workspace:GetAttribute("MatchState") ~= "InMatch" or not position then
+		return
+	end
+
+	for _, slot in pairs(state.slots) do
+		local cfg = Config[slot.name]
+		if not cfg.Infinite then -- il coltello resta a chi lo possiede
+			spawnItem(position, { type = "Weapon", name = slot.name, ammo = slot.ammo })
+			if slot.reserve > 0 then
+				spawnItem(position, { type = "Ammo", weapon = slot.name, rounds = slot.reserve })
+			end
+		end
+	end
+	if state.armor ~= "Nessuna" and state.armorIntegrity > 0 then
+		spawnItem(position, {
+			type = "Armor",
+			name = state.armor,
+			integrity = math.floor(state.armorIntegrity + 0.5),
+		})
+	end
+	if state.food > 0 then
+		spawnItem(position, { type = "Food", count = state.food })
+	end
+	if state.medikit > 0 then
+		spawnItem(position, { type = "Medikit", count = state.medikit })
+	end
+end)
+
+-- ===== Lasciare oggetti volontariamente =====
+dropRemote.OnServerEvent:Connect(function(player, what)
+	local state = PlayerState.Get(player)
+	local root = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+	if not state or state.busy or not root then
+		return
+	end
+	local position = root.Position
+
+	if what == "Armor" then
+		if state.armor == "Nessuna" then
+			return
+		end
+		if state.armorIntegrity > 0 then
+			spawnItem(position, {
+				type = "Armor",
+				name = state.armor,
+				integrity = math.floor(state.armorIntegrity + 0.5),
+			})
+		end
+		state.armor = "Nessuna"
+		state.armorIntegrity = 0
+	elseif what == "Food" then
+		if state.food <= 0 then
+			return
+		end
+		state.food -= 1
+		spawnItem(position, { type = "Food", count = 1 })
+	elseif what == "Medikit" then
+		if state.medikit <= 0 then
+			return
+		end
+		state.medikit -= 1
+		spawnItem(position, { type = "Medikit", count = 1 })
+	elseif what == "Ammo" then
+		-- lascia un caricatore di scorta dell'arma in mano
+		local slot = state.slots[state.active]
+		local cfg = Config[slot.name]
+		if cfg.Infinite or slot.reserve <= 0 then
+			return
+		end
+		local rounds = math.min(cfg.MagSize, slot.reserve)
+		slot.reserve -= rounds
+		spawnItem(position, { type = "Ammo", weapon = slot.name, rounds = rounds })
+	else
+		return
+	end
+
+	PlayerState.Refresh(player)
+	PlayerState.RequestAmmoSync(player)
+end)
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Script" referent="RBX00000000000000000000000000000056">
+			<Properties>
+				<string name="Name">MatchManager</string>
+				<bool name="Disabled">false</bool>
+				<ProtectedString name="Source"><![CDATA[-- Script: ServerScriptService > MatchManager
+-- Torneo a squadre: lobby, formazione squadre, scelta delle squadre incomplete (bot oppure bonus salute),
+-- lancio sulla mappa, zona sicura che si restringe, "impulso radar" periodico, ultima squadra in piedi vince.
+--
+-- Le squadre si formano quando parte il timer della lobby. Se una squadra è incompleta, i suoi membri
+-- votano: "bots" (i posti vuoti vengono riempiti da bot) oppure "health" (ogni membro ha più HP massimi).
+-- Vince la maggioranza; in parità o senza voti si usano i bot. Le squadre mancanti per arrivare a
+-- MinSquads sono sempre fatte solo di bot.
+
+local Players = game:GetService("Players")
+local Teams = game:GetService("Teams")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local TweenService = game:GetService("TweenService")
+local Workspace = game:GetService("Workspace")
+
+local BotService = require(script.Parent:WaitForChild("BotService"))
+
+local CONFIG = {
+	MinPlayers = 1, -- giocatori umani minimi per far partire il timer (i bot riempiono il resto)
+	SquadSize = 3,
+	LobbyCountdown = 20,
+	EndScreenTime = 8,
+
+	FillWithBots = true, -- false = niente bot e niente scelta: le squadre restano incomplete
+	MinSquads = 2, -- squadre minime in partita: le mancanti sono fatte solo di bot
+	HealthBonusPerMissing = 30, -- HP massimi in più per ogni posto vuoto, se la squadra sceglie il bonus
+
+	MapCenter = Vector3.new(0, 0, 0),
+	MapRadius = 400, -- raggio iniziale della zona sicura
+	DropHeight = 500, -- altezza da cui parte il raycast verso il suolo
+
+	-- Wait = secondi prima che la zona si restringa, Shrink = durata del restringimento
+	ZonePhases = {
+		{ Wait = 60, Shrink = 40, Radius = 250, Damage = 2 },
+		{ Wait = 45, Shrink = 30, Radius = 140, Damage = 4 },
+		{ Wait = 30, Shrink = 25, Radius = 60, Damage = 8 },
+		{ Wait = 20, Shrink = 20, Radius = 15, Damage = 15 },
+	},
+
+	RadarInterval = 45, -- ogni quanti secondi si rivela la posizione delle squadre
+}
+
+-- ===== Remotes =====
+local remotes = Instance.new("Folder")
+remotes.Name = "MatchRemotes"
+remotes.Parent = ReplicatedStorage
+
+local announceRemote = Instance.new("RemoteEvent")
+announceRemote.Name = "Announce"
+announceRemote.Parent = remotes
+
+-- Dati del radar: lista di { Name, Color, Position } per ogni squadra viva.
+local radarRemote = Instance.new("RemoteEvent")
+radarRemote.Name = "RadarPulse"
+radarRemote.Parent = remotes
+
+local squadRemotes = Instance.new("Folder")
+squadRemotes.Name = "SquadRemotes"
+squadRemotes.Parent = ReplicatedStorage
+
+-- server -> client: { missing, bonus, members, botVotes, healthVotes, mine }
+local squadInfoRemote = Instance.new("RemoteEvent")
+squadInfoRemote.Name = "SquadInfo"
+squadInfoRemote.Parent = squadRemotes
+
+-- client -> server: "bots" oppure "health"
+local squadVoteRemote = Instance.new("RemoteEvent")
+squadVoteRemote.Name = "SquadVote"
+squadVoteRemote.Parent = squadRemotes
+
+Players.CharacterAutoLoads = false
+
+-- ===== Stato =====
+local matchActive = false
+local participants = {} -- [player] = true finché è vivo
+local botParticipants = {} -- [bot] = true finché è vivo
+local squads = {} -- squadre della partita in corso
+local lobbySquads = {} -- squadre formate durante il timer
+local lobbySignature = nil -- chi c'era in lobby quando sono state formate
+local squadVotes = {} -- [player] = "bots" | "health"
+local zonePart = nil
+local zoneDamage = 1
+
+-- manda a tutti una chiave di Strings (+ argomenti): ogni client la traduce
+local function say(key, ...)
+	announceRemote:FireAllClients(key, ...)
+end
+
+local function waitWhileActive(seconds)
+	local elapsed = 0
+	while elapsed < seconds and matchActive do
+		task.wait(1)
+		elapsed += 1
+	end
+end
+
+-- ===== Utilità =====
+
+local function groundPosition(x, z)
+	local result = Workspace:Raycast(Vector3.new(x, CONFIG.DropHeight, z), Vector3.new(0, -CONFIG.DropHeight * 2, 0))
+	local y = result and result.Position.Y or 5
+	return Vector3.new(x, y + 4, z)
+end
+
+local function randomPointInMap(radius)
+	local angle = math.random() * math.pi * 2
+	local dist = math.sqrt(math.random()) * radius
+	return CONFIG.MapCenter.X + math.cos(angle) * dist, CONFIG.MapCenter.Z + math.sin(angle) * dist
+end
+
+local function aliveSquadCount()
+	local seen, count = {}, 0
+	for plr in pairs(participants) do
+		if plr.Team and not seen[plr.Team] then
+			seen[plr.Team] = true
+			count += 1
+		end
+	end
+	for bot in pairs(botParticipants) do
+		if not seen[bot.team] then
+			seen[bot.team] = true
+			count += 1
+		end
+	end
+	return count
+end
+
+-- ===== Squadre =====
+
+-- Crea le squadre (con i loro Team) e vi distribuisce i giocatori. Le squadre oltre quelle
+-- necessarie ai giocatori, fino a MinSquads, restano senza membri: le riempiranno i bot.
+local function buildSquads(playerList)
+	for i = #playerList, 2, -1 do
+		local j = math.random(i)
+		playerList[i], playerList[j] = playerList[j], playerList[i]
+	end
+
+	local humanCount = math.max(1, math.ceil(#playerList / CONFIG.SquadSize))
+	local count = humanCount
+	if CONFIG.FillWithBots then
+		count = math.max(count, CONFIG.MinSquads)
+	end
+
+	local result = {}
+	for i = 1, count do
+		local team = Instance.new("Team")
+		team.Name = "Squad " .. i
+		team.TeamColor = BrickColor.palette(i * 5 % 128)
+		team.AutoAssignable = false
+		team.Parent = Teams
+		result[i] = { team = team, members = {}, bots = {}, botCount = 0, healthBonus = 0 }
+	end
+
+	for index, plr in ipairs(playerList) do
+		local squad = result[(index - 1) % humanCount + 1]
+		plr.Team = squad.team
+		table.insert(squad.members, plr)
+	end
+	return result
+end
+
+local function missingSlots(squad)
+	return math.max(0, CONFIG.SquadSize - #squad.members)
+end
+
+local function voteCounts(squad)
+	local health, bots = 0, 0
+	for _, plr in ipairs(squad.members) do
+		if squadVotes[plr] == "health" then
+			health += 1
+		else
+			bots += 1 -- chi non ha votato conta come "bots"
+		end
+	end
+	return health, bots
+end
+
+-- Dice a ogni membro lo stato della sua squadra (posti vuoti, voti, scelta personale)
+local function sendSquadInfo(squad)
+	local missing = 0
+	if CONFIG.FillWithBots and #squad.members > 0 then
+		missing = missingSlots(squad)
+	end
+
+	local names = {}
+	for _, plr in ipairs(squad.members) do
+		table.insert(names, plr.DisplayName)
+	end
+	local health, bots = voteCounts(squad)
+
+	for _, plr in ipairs(squad.members) do
+		squadInfoRemote:FireClient(plr, {
+			missing = missing,
+			bonus = CONFIG.HealthBonusPerMissing * missing,
+			members = names,
+			botVotes = bots,
+			healthVotes = health,
+			mine = squadVotes[plr] or "bots",
+		})
+	end
+end
+
+-- Decide come completare la squadra: bot, bonus salute, oppure squadra tutta di bot
+local function decideFill(squad)
+	squad.botCount = 0
+	squad.healthBonus = 0
+	if not CONFIG.FillWithBots then
+		return
+	end
+
+	if #squad.members == 0 then
+		squad.botCount = CONFIG.SquadSize
+		return
+	end
+
+	local missing = missingSlots(squad)
+	if missing > 0 then
+		local health, bots = voteCounts(squad)
+		if health > bots then
+			squad.healthBonus = CONFIG.HealthBonusPerMissing * missing
+		else
+			squad.botCount = missing
+		end
+	end
+end
+
+-- ===== Squadre della lobby (formate quando parte il timer) =====
+
+local function playerSignature()
+	local ids = {}
+	for _, plr in ipairs(Players:GetPlayers()) do
+		table.insert(ids, plr.UserId)
+	end
+	table.sort(ids)
+	return table.concat(ids, ",")
+end
+
+local function destroyLobbySquads()
+	for _, squad in ipairs(lobbySquads) do
+		squad.team:Destroy()
+	end
+	lobbySquads = {}
+	lobbySignature = nil
+end
+
+-- Forma le squadre; le rifà solo se qualcuno è entrato o uscito (i voti restano ai giocatori)
+local function refreshLobbySquads()
+	local signature = playerSignature()
+	if signature == lobbySignature then
+		return
+	end
+	for _, squad in ipairs(lobbySquads) do
+		squad.team:Destroy()
+	end
+	lobbySquads = buildSquads(Players:GetPlayers())
+	lobbySignature = signature
+	for _, squad in ipairs(lobbySquads) do
+		sendSquadInfo(squad)
+	end
+end
+
+squadVoteRemote.OnServerEvent:Connect(function(plr, choice)
+	if choice ~= "bots" and choice ~= "health" then
+		return
+	end
+	if Workspace:GetAttribute("MatchState") ~= "Lobby" then
+		return -- dopo l'inizio della partita la scelta è bloccata
+	end
+	squadVotes[plr] = choice
+	for _, squad in ipairs(lobbySquads) do
+		if table.find(squad.members, plr) then
+			sendSquadInfo(squad)
+			break
+		end
+	end
+end)
+
+-- ===== Zona sicura =====
+
+local function createZone()
+	local height = 800
+	zonePart = Instance.new("Part")
+	zonePart.Name = "SafeZone"
+	zonePart.Shape = Enum.PartType.Cylinder
+	zonePart.Anchored = true
+	zonePart.CanCollide = false
+	zonePart.CanQuery = false
+	zonePart.CanTouch = false
+	zonePart.CastShadow = false
+	zonePart.Material = Enum.Material.ForceField
+	zonePart.Color = Color3.fromRGB(80, 170, 255)
+	zonePart.Transparency = 0.6
+	-- il cilindro ha l'asse lungo X: lo giriamo per metterlo in verticale
+	zonePart.Size = Vector3.new(height, CONFIG.MapRadius * 2, CONFIG.MapRadius * 2)
+	zonePart.CFrame = CFrame.new(CONFIG.MapCenter) * CFrame.Angles(0, 0, math.pi / 2)
+	zonePart.Parent = Workspace
+end
+
+local function runZone()
+	for _, phase in ipairs(CONFIG.ZonePhases) do
+		say("match.zone_in", phase.Wait)
+		waitWhileActive(phase.Wait)
+		if not matchActive then
+			return
+		end
+		zoneDamage = phase.Damage
+		say("match.zone_shrinking")
+		local diameter = phase.Radius * 2
+		TweenService:Create(zonePart, TweenInfo.new(phase.Shrink, Enum.EasingStyle.Linear), {
+			Size = Vector3.new(zonePart.Size.X, diameter, diameter),
+		}):Play()
+		waitWhileActive(phase.Shrink)
+	end
+end
+
+local function zoneDamageLoop()
+	while matchActive do
+		task.wait(1)
+		if not zonePart then
+			return
+		end
+		local radius = zonePart.Size.Y / 2
+
+		for plr in pairs(participants) do
+			local character = plr.Character
+			local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+			local root = character and character:FindFirstChild("HumanoidRootPart")
+			if humanoid and root and humanoid.Health > 0 then
+				local flat = Vector2.new(root.Position.X - CONFIG.MapCenter.X, root.Position.Z - CONFIG.MapCenter.Z)
+				if flat.Magnitude > radius then
+					humanoid:SetAttribute("LastAttacker", nil)
+					humanoid:SetAttribute("LastAttackerName", nil)
+					humanoid:TakeDamage(zoneDamage)
+				end
+			end
+		end
+
+		for bot in pairs(botParticipants) do
+			local root = bot.root
+			if root.Parent and bot.humanoid.Health > 0 then
+				local flat = Vector2.new(root.Position.X - CONFIG.MapCenter.X, root.Position.Z - CONFIG.MapCenter.Z)
+				if flat.Magnitude > radius then
+					bot.humanoid:SetAttribute("LastAttackerName", nil)
+					bot.humanoid:TakeDamage(zoneDamage)
+				end
+			end
+		end
+	end
+end
+
+-- ===== Radar =====
+
+local function radarLoop()
+	while matchActive do
+		waitWhileActive(CONFIG.RadarInterval)
+		if not matchActive then
+			return
+		end
+		local data = {}
+		for _, squad in ipairs(squads) do
+			local sum, n = Vector3.zero, 0
+			for _, plr in ipairs(squad.members) do
+				local root = participants[plr] and plr.Character and plr.Character:FindFirstChild("HumanoidRootPart")
+				if root then
+					sum += root.Position
+					n += 1
+				end
+			end
+			for _, bot in ipairs(squad.bots) do
+				if botParticipants[bot] and bot.root.Parent then
+					sum += bot.root.Position
+					n += 1
+				end
+			end
+			if n > 0 then
+				table.insert(data, {
+					Name = squad.team.Name,
+					Color = squad.team.TeamColor.Color,
+					Position = sum / n,
+				})
+			end
+		end
+		radarRemote:FireAllClients(data)
+		say("match.radar_pulse")
+	end
+end
+
+-- ===== Eliminazioni =====
+
+local function announceKill(victimName, humanoid)
+	local killerName = humanoid:GetAttribute("LastAttackerName")
+	if killerName then
+		say("match.kill", killerName, victimName)
+	else
+		say("match.zone_kill", victimName)
+	end
+end
+
+local function hookDeath(plr, humanoid)
+	humanoid.Died:Connect(function()
+		if not participants[plr] then
+			return
+		end
+		participants[plr] = nil
+		announceKill(plr.Name, humanoid)
+	end)
+end
+
+local function onBotDied(bot)
+	if not botParticipants[bot] then
+		return
+	end
+	botParticipants[bot] = nil
+	announceKill(bot.name, bot.humanoid)
+end
+
+Players.PlayerRemoving:Connect(function(plr)
+	participants[plr] = nil
+	squadVotes[plr] = nil
+end)
+
+-- ===== Flusso della partita =====
+
+local function loadLobbyCharacters()
+	for _, plr in ipairs(Players:GetPlayers()) do
+		plr.Team = nil
+		task.spawn(function()
+			plr:LoadCharacter()
+		end)
+	end
+end
+
+local function runMatch()
+	matchActive = true
+	Workspace:SetAttribute("MatchState", "InMatch") -- da qui i voti sono bloccati
+	-- il radar sul client usa questi valori per disegnare la mappa
+	Workspace:SetAttribute("MapCenterX", CONFIG.MapCenter.X)
+	Workspace:SetAttribute("MapCenterZ", CONFIG.MapCenter.Z)
+	Workspace:SetAttribute("MapRadius", CONFIG.MapRadius)
+	table.clear(participants)
+	table.clear(botParticipants)
+
+	-- squadre formate in lobby (rifatte solo se qualcuno è entrato o uscito all'ultimo istante)
+	refreshLobbySquads()
+	squads = lobbySquads
+	lobbySquads = {}
+	lobbySignature = nil
+	for _, squad in ipairs(squads) do
+		decideFill(squad)
+	end
+
+	createZone()
+	zoneDamage = 1
+
+	local pendingBots = 0
+	for _, squad in ipairs(squads) do
+		local cx, cz = randomPointInMap(CONFIG.MapRadius * 0.85)
+		local total = #squad.members + squad.botCount
+
+		for i, plr in ipairs(squad.members) do
+			participants[plr] = true
+			task.spawn(function()
+				plr:LoadCharacter()
+				local character = plr.Character
+				if not character then
+					return
+				end
+				local angle = (i / total) * math.pi * 2
+				character:PivotTo(CFrame.new(groundPosition(cx + math.cos(angle) * 6, cz + math.sin(angle) * 6)))
+				local humanoid = character:WaitForChild("Humanoid")
+				if squad.healthBonus > 0 then
+					humanoid.MaxHealth += squad.healthBonus
+					humanoid.Health = humanoid.MaxHealth
+				end
+				hookDeath(plr, humanoid)
+			end)
+		end
+
+		-- i bot completano la squadra
+		for b = 1, squad.botCount do
+			pendingBots += 1
+			task.spawn(function()
+				local angle = ((#squad.members + b) / total) * math.pi * 2
+				local bot = BotService.Spawn({
+					team = squad.team,
+					position = groundPosition(cx + math.cos(angle) * 6, cz + math.sin(angle) * 6),
+					onDied = onBotDied,
+				})
+				if bot then
+					botParticipants[bot] = true
+					table.insert(squad.bots, bot)
+				end
+				pendingBots -= 1
+			end)
+		end
+	end
+
+	-- aspetta che i bot siano stati creati (al massimo 15 secondi)
+	local waited = 0
+	while pendingBots > 0 and waited < 15 do
+		task.wait(0.25)
+		waited += 0.25
+	end
+
+	-- avvisa le squadre di come sono state completate
+	local totalBots = 0
+	for _, squad in ipairs(squads) do
+		totalBots += #squad.bots
+		for _, plr in ipairs(squad.members) do
+			if #squad.bots > 0 then
+				announceRemote:FireClient(plr, "match.squad_bots", #squad.bots)
+			elseif squad.healthBonus > 0 then
+				announceRemote:FireClient(plr, "match.squad_health", squad.healthBonus)
+			end
+		end
+	end
+	if totalBots > 0 then
+		say("match.bots_added", totalBots)
+	end
+
+	task.wait(2)
+	say("match.started")
+	task.spawn(runZone)
+	task.spawn(zoneDamageLoop)
+	task.spawn(radarLoop)
+
+	local humansOut = false
+	while matchActive do
+		task.wait(1)
+		if aliveSquadCount() <= 1 then
+			matchActive = false
+		elseif CONFIG.FillWithBots and next(participants) == nil then
+			matchActive = false -- tutti i giocatori sono fuori: la partita finisce
+			humansOut = true
+		end
+	end
+
+	local winner = nil
+	for plr in pairs(participants) do
+		winner = plr.Team
+		break
+	end
+	if not winner then
+		for bot in pairs(botParticipants) do
+			winner = bot.team
+			break
+		end
+	end
+	if humansOut then
+		say("match.humans_out")
+	elseif winner then
+		say("match.winner", winner.Name)
+	else
+		say("match.draw")
+	end
+
+	task.wait(CONFIG.EndScreenTime)
+
+	if zonePart then
+		zonePart:Destroy()
+		zonePart = nil
+	end
+	table.clear(participants)
+	table.clear(botParticipants)
+	BotService.CleanupAll()
+	for _, squad in ipairs(squads) do
+		squad.team:Destroy()
+	end
+	squads = {}
+
+	-- ripulisce il loot rimasto a terra
+	local loot = Workspace:FindFirstChild("LootItems")
+	if loot then
+		loot:ClearAllChildren()
+	end
+end
+
+Players.PlayerAdded:Connect(function(plr)
+	if not matchActive then
+		plr:LoadCharacter()
+	else
+		-- chi entra a partita in corso aspetta la prossima
+		task.delay(3, function()
+			announceRemote:FireClient(plr, "match.in_progress")
+		end)
+	end
+end)
+
+-- ===== Ciclo principale =====
+while true do
+	Workspace:SetAttribute("MatchState", "Lobby")
+	destroyLobbySquads()
+	loadLobbyCharacters()
+
+	local ready = false
+	while not ready do
+		while #Players:GetPlayers() < CONFIG.MinPlayers do
+			task.wait(1)
+		end
+		ready = true
+		for t = CONFIG.LobbyCountdown, 1, -1 do
+			if #Players:GetPlayers() < CONFIG.MinPlayers then
+				ready = false
+				break
+			end
+			refreshLobbySquads() -- all'inizio del timer le squadre si formano e quelle incomplete possono scegliere
+			if t <= 5 or t % 5 == 0 then
+				say("match.countdown", t)
+			end
+			task.wait(1)
+		end
+	end
+
+	runMatch()
+end
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="ModuleScript" referent="RBX00000000000000000000000000000057">
+			<Properties>
+				<string name="Name">PlayerState</string>
+				<ProtectedString name="Source"><![CDATA[-- ModuleScript: ServerScriptService > PlayerState
+-- Stato di combattimento di ogni giocatore, solo lato server:
+-- armatura, munizioni, cibo, medikit, stamina, peso e velocità.
+
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local EquipmentConfig = require(ReplicatedStorage:WaitForChild("EquipmentConfig"))
+local WeaponConfig = require(ReplicatedStorage:WaitForChild("WeaponConfig"))
+
+local PlayerState = {}
+
+local DEFAULT_PRESET = "Assault"
+
+local states = {} -- [player] = stato di combattimento (esiste solo se il giocatore è vivo)
+local chosenLoadouts = {} -- [player] = equipaggiamento scelto nel menu
+
+local spawnedEvent = Instance.new("BindableEvent")
+PlayerState.OnSpawned = spawnedEvent.Event -- anche usato per chiedere a WeaponService di rinviare le munizioni
+
+local diedEvent = Instance.new("BindableEvent")
+PlayerState.OnDied = diedEvent.Event -- (player, state, position)
+
+local function humanoidOf(player)
+	local character = player.Character
+	return character and character:FindFirstChildOfClass("Humanoid")
+end
+
+local function currentWeight(state)
+	local total = EquipmentConfig.Armors[state.armor].Weight
+	total += state.food * EquipmentConfig.Food.Weight
+	total += state.medikit * EquipmentConfig.Medikit.Weight
+	for _, slot in pairs(state.slots) do
+		local cfg = WeaponConfig[slot.name]
+		total += cfg.Weight
+		if not cfg.Infinite then
+			-- il peso delle munizioni cala mentre si spara
+			total += (slot.ammo + slot.reserve) * cfg.MagWeight / cfg.MagSize
+		end
+	end
+	return total
+end
+
+local function applyMovement(player, state)
+	local humanoid = humanoidOf(player)
+	if not humanoid then
+		return
+	end
+	local activeCfg = WeaponConfig[state.slots[state.active].name]
+	local speed = EquipmentConfig.BaseWalkSpeed * state.tier.Speed * (activeCfg.Mobility or 1)
+	if state.sprinting then
+		speed *= EquipmentConfig.SprintMultiplier
+	end
+	if state.busy then
+		speed *= EquipmentConfig.UseSpeedMultiplier
+	end
+	humanoid.WalkSpeed = speed
+	humanoid.UseJumpPower = true
+	humanoid.JumpPower = EquipmentConfig.BaseJumpPower * state.tier.Jump
+	player:SetAttribute("Sprinting", state.sprinting) -- letto dai client per il rumore dei passi
+end
+
+function PlayerState.Get(player)
+	return states[player]
+end
+
+function PlayerState.All()
+	return states
+end
+
+function PlayerState.Clear(player, forgetChoice)
+	states[player] = nil
+	if forgetChoice then
+		chosenLoadouts[player] = nil
+	end
+end
+
+function PlayerState.SetChosenLoadout(player, loadout)
+	local clean, err, a, b = EquipmentConfig.CleanLoadout(loadout, WeaponConfig)
+	if not clean then
+		return false, err, a, b -- err è una chiave di Strings, a/b i suoi argomenti
+	end
+	chosenLoadouts[player] = clean
+	return true
+end
+
+local function getChosen(player)
+	return chosenLoadouts[player] or (EquipmentConfig.CleanLoadout(EquipmentConfig.Presets[DEFAULT_PRESET], WeaponConfig))
+end
+
+-- Ricalcola peso, fascia di velocità e aggiorna gli attributi letti dall'HUD
+function PlayerState.Refresh(player)
+	local state = states[player]
+	if not state then
+		return
+	end
+	state.weight = currentWeight(state)
+	state.tier = EquipmentConfig.GetTier(state.weight)
+
+	player:SetAttribute("Weight", math.floor(state.weight * 10 + 0.5) / 10)
+	player:SetAttribute("SpeedPercent", math.floor(state.tier.Speed * 100 + 0.5))
+	player:SetAttribute("ArmorName", state.armor)
+	player:SetAttribute("ArmorIntegrity", math.floor(state.armorIntegrity + 0.5))
+	player:SetAttribute("Food", state.food)
+	player:SetAttribute("Medikit", state.medikit)
+	player:SetAttribute("ActiveSlot", state.active)
+
+	applyMovement(player, state)
+end
+
+-- Crea lo stato iniziale dall'equipaggiamento scelto (da chiamare ad ogni spawn)
+function PlayerState.Spawn(player)
+	local loadout = getChosen(player)
+
+	local function makeSlot(name, spareMags)
+		local cfg = WeaponConfig[name]
+		return {
+			name = name,
+			ammo = cfg.MagSize,
+			reserve = cfg.Infinite and 0 or spareMags * cfg.MagSize,
+		}
+	end
+
+	local state = {
+		armor = loadout.Armor,
+		armorIntegrity = EquipmentConfig.Armors[loadout.Armor].Durability,
+		food = loadout.Food,
+		medikit = loadout.Medikit,
+		stamina = EquipmentConfig.MaxStamina,
+		active = "Primary",
+		slots = {
+			Primary = makeSlot(loadout.Primary, loadout.PrimaryMags),
+			Secondary = makeSlot(loadout.Secondary, loadout.SecondaryMags),
+			Melee = makeSlot(loadout.Melee, 0),
+		},
+		lastShot = 0,
+		drawUntil = 0,
+		reloading = false,
+		reloadId = 0,
+		busy = false, -- sta usando cibo o medikit
+		useId = 0,
+		sprinting = false,
+		regenBoostUntil = 0,
+	}
+	states[player] = state
+
+	PlayerState.Refresh(player)
+	player:SetAttribute("Stamina", state.stamina)
+	spawnedEvent:Fire(player)
+	return state
+end
+
+-- Interrompe l'uso di cibo/medikit (chiamato quando si subisce un colpo)
+function PlayerState.InterruptUse(player)
+	local state = states[player]
+	if state and state.busy then
+		state.busy = false
+		state.useId += 1
+		applyMovement(player, state)
+	end
+end
+
+function PlayerState.SetSprint(player, wanted)
+	local state = states[player]
+	if not state then
+		return
+	end
+	if wanted and (state.stamina < EquipmentConfig.MinStaminaToSprint or state.busy) then
+		return
+	end
+	if state.sprinting ~= wanted then
+		state.sprinting = wanted
+		applyMovement(player, state)
+	end
+end
+
+-- Applica l'armatura a un danno in arrivo e la consuma. Ritorna il danno finale.
+function PlayerState.ApplyDamage(player, rawDamage)
+	local state = states[player]
+	if not state then
+		return rawDamage
+	end
+	PlayerState.InterruptUse(player)
+
+	local armor = EquipmentConfig.Armors[state.armor]
+	if armor.Protection > 0 and state.armorIntegrity > 0 then
+		-- la protezione cala insieme all'integrità: il Tank diventa via via più vulnerabile
+		local effective = armor.Protection * (state.armorIntegrity / armor.Durability)
+		state.armorIntegrity = math.max(0, state.armorIntegrity - rawDamage * EquipmentConfig.ArmorWearPerDamage)
+		player:SetAttribute("ArmorIntegrity", math.floor(state.armorIntegrity + 0.5))
+		return rawDamage * (1 - effective)
+	end
+	return rawDamage
+end
+
+function PlayerState.WeightOf(state)
+	return currentWeight(state)
+end
+
+function PlayerState.RequestAmmoSync(player)
+	spawnedEvent:Fire(player)
+end
+
+function PlayerState.NotifyDied(player, state, position)
+	diedEvent:Fire(player, state, position)
+end
+
+return PlayerState
+]]></ProtectedString>
+			</Properties>
+		</Item>
+		<Item class="Script" referent="RBX00000000000000000000000000000058">
+			<Properties>
+				<string name="Name">WeaponService</string>
+				<bool name="Disabled">false</bool>
+				<ProtectedString name="Source"><![CDATA[-- Script: ServerScriptService > WeaponService  (sostituisce la versione precedente)
+-- Il server decide tutto: cadenza di fuoco, munizioni, raycast, armatura e danni.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+
+local Config = require(ReplicatedStorage:WaitForChild("WeaponConfig"))
+local PlayerState = require(script.Parent:WaitForChild("PlayerState"))
+local BotService = require(script.Parent:WaitForChild("BotService"))
+
+local DRAW_TIME = 0.35 -- tempo per estrarre un'arma dopo il cambio
+
+local remotes = Instance.new("Folder")
+remotes.Name = "WeaponRemotes"
+remotes.Parent = ReplicatedStorage
+
+local function newRemote(name)
+	local remote = Instance.new("RemoteEvent")
+	remote.Name = name
+	remote.Parent = remotes
+	return remote
+end
+
+local fireRemote = newRemote("Fire")
+local reloadRemote = newRemote("Reload")
+local switchRemote = newRemote("Switch")
+local syncRemote = newRemote("Sync")
+local ammoRemote = newRemote("AmmoUpdate")
+local hitRemote = newRemote("HitMarker")
+
+local function sendAmmo(player)
+	local state = PlayerState.Get(player)
+	if not state then
+		return
+	end
+	local slot = state.slots[state.active]
+	ammoRemote:FireClient(player, state.active, slot.name, slot.ammo, slot.reserve, state.reloading)
+end
+
+PlayerState.OnSpawned:Connect(sendAmmo)
+syncRemote.OnServerEvent:Connect(sendAmmo)
+
+-- ===== Ricarica =====
+local function startReload(player)
+	local state = PlayerState.Get(player)
+	if not state or state.reloading or state.busy then
+		return
+	end
+	local slot = state.slots[state.active]
+	local cfg = Config[slot.name]
+	if cfg.Infinite or slot.ammo >= cfg.MagSize or slot.reserve <= 0 then
+		return
+	end
+
+	state.reloading = true
+	state.reloadId += 1
+	local myId = state.reloadId
+	sendAmmo(player)
+
+	task.delay(cfg.ReloadTime, function()
+		-- annullata se il giocatore è morto o ha cambiato arma
+		if PlayerState.Get(player) ~= state or state.reloadId ~= myId then
+			return
+		end
+		local moved = math.min(cfg.MagSize - slot.ammo, slot.reserve)
+		slot.ammo += moved
+		slot.reserve -= moved
+		state.reloading = false
+		sendAmmo(player)
+	end)
+end
+
+reloadRemote.OnServerEvent:Connect(startReload)
+
+-- ===== Cambio arma =====
+switchRemote.OnServerEvent:Connect(function(player, slotName)
+	local state = PlayerState.Get(player)
+	if not state or state.busy then
+		return
+	end
+	if slotName ~= "Primary" and slotName ~= "Secondary" and slotName ~= "Melee" then
+		return
+	end
+	if state.active == slotName then
+		return
+	end
+	state.reloadId += 1 -- annulla un'eventuale ricarica
+	state.reloading = false
+	state.active = slotName
+	state.drawUntil = os.clock() + DRAW_TIME
+	PlayerState.Refresh(player) -- ogni arma ha la sua mobilità
+	sendAmmo(player)
+end)
+
+-- ===== Colpi =====
+local function applyHit(shooter, cfg, result)
+	local hitPart = result.Instance
+	local model = hitPart:FindFirstAncestorOfClass("Model")
+	local humanoid = model and model:FindFirstChildOfClass("Humanoid")
+	if not humanoid or humanoid.Health <= 0 then
+		return
+	end
+
+	local victim = Players:GetPlayerFromCharacter(model)
+	if victim then
+		if victim == shooter then
+			return
+		end
+		-- niente fuoco amico
+		if victim.Team ~= nil and victim.Team == shooter.Team then
+			return
+		end
+	elseif BotService.IsBot(model) then
+		-- niente fuoco amico nemmeno sui bot della propria squadra
+		if shooter.Team ~= nil and BotService.TeamOf(model) == shooter.Team then
+			return
+		end
+	end
+
+	local isHead = hitPart.Name == "Head"
+	local damage = cfg.Damage
+	if isHead then
+		damage *= cfg.HeadshotMultiplier
+	end
+	if victim then
+		damage = PlayerState.ApplyDamage(victim, damage) -- armatura e usura
+	elseif BotService.IsBot(model) then
+		damage = BotService.ApplyDamage(model, damage)
+	end
+
+	humanoid:SetAttribute("LastAttacker", shooter.UserId)
+	humanoid:SetAttribute("LastAttackerName", shooter.Name) -- per il kill feed
+	humanoid:TakeDamage(damage)
+	hitRemote:FireClient(shooter, isHead)
+end
+
+fireRemote.OnServerEvent:Connect(function(player, targetPos)
+	if typeof(targetPos) ~= "Vector3" then
+		return
+	end
+
+	local state = PlayerState.Get(player)
+	if not state or state.reloading or state.busy then
+		return
+	end
+	local now = os.clock()
+	if now < state.drawUntil then
+		return
+	end
+
+	local slot = state.slots[state.active]
+	local cfg = Config[slot.name]
+	if not cfg.Infinite and slot.ammo <= 0 then
+		return
+	end
+	if now - state.lastShot < cfg.FireRate * 0.9 then
+		return
+	end
+
+	local character = player.Character
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	local head = character and character:FindFirstChild("Head")
+	if not humanoid or humanoid.Health <= 0 or not head then
+		return
+	end
+
+	local origin = head.Position
+	local toTarget = targetPos - origin
+	local distance = toTarget.Magnitude
+	if distance ~= distance or distance < 0.1 then
+		return
+	end
+	local baseDirection = toTarget.Unit
+
+	state.lastShot = now
+	if not cfg.Infinite then
+		slot.ammo -= 1
+	end
+
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = { character }
+
+	for _ = 1, cfg.Pellets do
+		local direction = baseDirection
+		if cfg.Spread > 0 then
+			local spread = math.rad(cfg.Spread)
+			local offset = CFrame.Angles((math.random() - 0.5) * 2 * spread, (math.random() - 0.5) * 2 * spread, 0)
+			direction = (CFrame.lookAt(Vector3.zero, baseDirection) * offset).LookVector
+		end
+		local result = Workspace:Raycast(origin, direction * cfg.Range, params)
+		if result then
+			applyHit(player, cfg, result)
+		end
+	end
+
+	PlayerState.Refresh(player) -- sparando il peso cala, quindi si diventa più veloci
+	sendAmmo(player)
+	if not cfg.Infinite and slot.ammo == 0 then
+		startReload(player) -- ricarica automatica se ci sono caricatori di scorta
+	end
+end)
+]]></ProtectedString>
+			</Properties>
+		</Item>
+	</Item>
+	<Item class="StarterPlayer" referent="RBX00000000000000000000000000000063">
+		<Properties>
+			<string name="Name">StarterPlayer</string>
+		</Properties>
+		<Item class="StarterPlayerScripts" referent="RBX00000000000000000000000000000062">
+			<Properties>
+				<string name="Name">StarterPlayerScripts</string>
+			</Properties>
+			<Item class="LocalScript" referent="RBX0000000000000000000000000000005A">
+				<Properties>
+					<string name="Name">CommsClient</string>
+					<bool name="Disabled">false</bool>
+					<ProtectedString name="Source"><![CDATA[-- LocalScript: StarterPlayer > StarterPlayerScripts > CommsClient
+-- Radio di squadra nell'HUD: T = scrivi, F1-F4 = chiamate rapide.
+-- La barra mostra quanto il segnale del team è "esposto": se arriva al massimo, i nemici
+-- vedono dove sei sul radar.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+local Workspace = game:GetService("Workspace")
+
+local player = Players.LocalPlayer
+
+local Strings = require(ReplicatedStorage:WaitForChild("Strings"))
+local CommsConfig = require(ReplicatedStorage:WaitForChild("CommsConfig"))
+
+local remotes = ReplicatedStorage:WaitForChild("CommsRemotes")
+local sendRemote = remotes:WaitForChild("Send")
+local receiveRemote = remotes:WaitForChild("Receive")
+local exposureRemote = remotes:WaitForChild("Exposure")
+
+local LOG_LINES = 6
+local LINE_LIFETIME = 20 -- secondi di visibilità di un messaggio
+
+-- ===== UI =====
+local gui = Instance.new("ScreenGui")
+gui.Name = "CommsHUD"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = true
+gui.Parent = player:WaitForChild("PlayerGui")
+
+-- sopra il pannello di stato del WeaponClient (in basso a sinistra)
+local panel = Instance.new("Frame")
+panel.AnchorPoint = Vector2.new(0, 1)
+panel.Position = UDim2.new(0, 24, 1, -120)
+panel.Size = UDim2.fromOffset(380, 200)
+panel.BackgroundTransparency = 1
+panel.Visible = false
+panel.Parent = gui
+
+local logLabel = Instance.new("TextLabel")
+logLabel.Position = UDim2.fromOffset(0, 0)
+logLabel.Size = UDim2.fromOffset(380, 118)
+logLabel.BackgroundColor3 = Color3.fromRGB(15, 15, 20)
+logLabel.BackgroundTransparency = 0.6
+logLabel.TextColor3 = Color3.new(1, 1, 1)
+logLabel.Font = Enum.Font.Gotham
+logLabel.TextSize = 15
+logLabel.TextXAlignment = Enum.TextXAlignment.Left
+logLabel.TextYAlignment = Enum.TextYAlignment.Bottom
+logLabel.TextWrapped = true
+logLabel.RichText = true
+logLabel.Text = ""
+logLabel.Visible = false
+logLabel.Parent = panel
+
+local barBack = Instance.new("Frame")
+barBack.Position = UDim2.fromOffset(0, 124)
+barBack.Size = UDim2.fromOffset(380, 10)
+barBack.BackgroundColor3 = Color3.fromRGB(15, 15, 20)
+barBack.BackgroundTransparency = 0.3
+barBack.BorderSizePixel = 0
+barBack.Parent = panel
+
+local barFill = Instance.new("Frame")
+barFill.Size = UDim2.fromScale(0, 1)
+barFill.BackgroundColor3 = Color3.fromRGB(90, 220, 110)
+barFill.BorderSizePixel = 0
+barFill.Parent = barBack
+
+local signalLabel = Instance.new("TextLabel")
+signalLabel.Position = UDim2.fromOffset(0, 136)
+signalLabel.Size = UDim2.fromOffset(380, 18)
+signalLabel.BackgroundTransparency = 1
+signalLabel.TextColor3 = Color3.new(1, 1, 1)
+signalLabel.Font = Enum.Font.GothamBold
+signalLabel.TextSize = 14
+signalLabel.TextXAlignment = Enum.TextXAlignment.Left
+signalLabel.Text = ""
+signalLabel.Parent = panel
+
+local hintLabel = Instance.new("TextLabel")
+hintLabel.Position = UDim2.fromOffset(0, 154)
+hintLabel.Size = UDim2.fromOffset(380, 16)
+hintLabel.BackgroundTransparency = 1
+hintLabel.TextColor3 = Color3.fromRGB(190, 200, 215)
+hintLabel.Font = Enum.Font.Gotham
+hintLabel.TextSize = 13
+hintLabel.TextXAlignment = Enum.TextXAlignment.Left
+hintLabel.Text = Strings.Get("comms.hint")
+hintLabel.Parent = panel
+
+local input = Instance.new("TextBox")
+input.Position = UDim2.fromOffset(0, 172)
+input.Size = UDim2.fromOffset(380, 28)
+input.BackgroundColor3 = Color3.fromRGB(30, 36, 48)
+input.TextColor3 = Color3.new(1, 1, 1)
+input.PlaceholderText = Strings.Get("comms.placeholder")
+input.PlaceholderColor3 = Color3.fromRGB(140, 150, 165)
+input.Font = Enum.Font.Gotham
+input.TextSize = 15
+input.TextXAlignment = Enum.TextXAlignment.Left
+input.ClearTextOnFocus = false
+input.Text = ""
+input.Visible = false
+input.Parent = panel
+
+-- ===== Esposizione del segnale =====
+local exposure = 0
+
+local function updateBar()
+	local ratio = math.clamp(exposure / CommsConfig.MaxExposure, 0, 1)
+	barFill.Size = UDim2.fromScale(ratio, 1)
+	barFill.BackgroundColor3 = Color3.fromRGB(90, 220, 110):Lerp(Color3.fromRGB(255, 70, 70), ratio)
+
+	local text = Strings.Get("comms.signal", exposure)
+	local risky = exposure >= CommsConfig.WarnThreshold
+	if risky then
+		text ..= "   " .. Strings.Get("comms.risk")
+	end
+	signalLabel.Text = text
+	signalLabel.TextColor3 = risky and Color3.fromRGB(255, 120, 120) or Color3.new(1, 1, 1)
+end
+
+exposureRemote.OnClientEvent:Connect(function(value)
+	exposure = value
+	updateBar()
+end)
+updateBar()
+
+-- ===== Messaggi =====
+local lines = {}
+
+local function escape(text)
+	return (text:gsub("&", "&amp;"):gsub("<", "&lt;"):gsub(">", "&gt;"))
+end
+
+local function refreshLog()
+	local now = os.clock()
+	local parts = {}
+	for _, line in ipairs(lines) do
+		if now - line.time < LINE_LIFETIME then
+			table.insert(parts, ('<font color="#8fd3ff">[%s]</font> %s'):format(escape(line.name), escape(line.text)))
+		end
+	end
+	logLabel.Text = table.concat(parts, "\n")
+	logLabel.Visible = #parts > 0
+end
+
+receiveRemote.OnClientEvent:Connect(function(senderName, kind, content)
+	local text = (kind == "quick") and Strings.Get("comms.quick." .. content) or content
+	table.insert(lines, { name = senderName, text = text, time = os.clock() })
+	while #lines > LOG_LINES do
+		table.remove(lines, 1)
+	end
+	refreshLog()
+end)
+
+task.spawn(function()
+	while true do
+		task.wait(1)
+		refreshLog()
+	end
+end)
+
+-- ===== Input =====
+local function openInput()
+	input.Visible = true
+	input:CaptureFocus()
+	task.wait() -- toglie la "t" che ha aperto la casella
+	input.Text = ""
+end
+
+input.FocusLost:Connect(function(enterPressed)
+	local text = input.Text:match("^%s*(.-)%s*$")
+	input.Text = ""
+	input.Visible = false
+	if enterPressed and #text > 0 then
+		local length = utf8.len(text)
+		if length and length > CommsConfig.MaxMessageLength then
+			local cut = utf8.offset(text, CommsConfig.MaxMessageLength + 1)
+			text = text:sub(1, cut - 1)
+		end
+		sendRemote:FireServer("text", text)
+	end
+end)
+
+local quickKeys = {
+	[Enum.KeyCode.F1] = 1,
+	[Enum.KeyCode.F2] = 2,
+	[Enum.KeyCode.F3] = 3,
+	[Enum.KeyCode.F4] = 4,
+}
+
+UserInputService.InputBegan:Connect(function(inputObject, processed)
+	if processed or not panel.Visible then
+		return
+	end
+	if inputObject.KeyCode == Enum.KeyCode.T then
+		task.spawn(openInput)
+	else
+		local index = quickKeys[inputObject.KeyCode]
+		if index and CommsConfig.QuickCalls[index] then
+			sendRemote:FireServer("quick", CommsConfig.QuickCalls[index])
+		end
+	end
+end)
+
+-- il pannello compare solo in partita e solo se si ha una squadra
+RunService.RenderStepped:Connect(function()
+	local visible = Workspace:GetAttribute("MatchState") == "InMatch" and player.Team ~= nil
+	panel.Visible = visible
+	if not visible then
+		input.Visible = false
+		if exposure ~= 0 then
+			exposure = 0
+			updateBar()
+		end
+	end
+end)
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="RBX0000000000000000000000000000005B">
+				<Properties>
+					<string name="Name">DropMenu</string>
+					<bool name="Disabled">false</bool>
+					<ProtectedString name="Source"><![CDATA[-- LocalScript: StarterPlayer > StarterPlayerScripts > DropMenu
+-- Tasto X: piccolo menu per lasciare a terra parte dell'equipaggiamento e alleggerirti.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local UserInputService = game:GetService("UserInputService")
+
+local player = Players.LocalPlayer
+local Strings = require(ReplicatedStorage:WaitForChild("Strings"))
+local dropRemote = ReplicatedStorage:WaitForChild("LootRemotes"):WaitForChild("DropItem")
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "DropMenu"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = true
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local panel = Instance.new("Frame")
+panel.AnchorPoint = Vector2.new(0, 0.5)
+panel.Position = UDim2.new(0, 24, 0.5, 0)
+panel.Size = UDim2.fromOffset(220, 230)
+panel.BackgroundColor3 = Color3.fromRGB(20, 24, 32)
+panel.BackgroundTransparency = 0.1
+panel.Visible = false
+panel.Parent = gui
+Instance.new("UICorner").Parent = panel
+
+local title = Instance.new("TextLabel")
+title.Size = UDim2.new(1, 0, 0, 34)
+title.BackgroundTransparency = 1
+title.Text = Strings.Get("drop.title")
+title.TextColor3 = Color3.fromRGB(120, 200, 255)
+title.Font = Enum.Font.GothamBold
+title.TextSize = 16
+title.Parent = panel
+
+-- { chiave testo in Strings, oggetto da lasciare }
+local entries = {
+	{ "drop.armor", "Armor" },
+	{ "drop.food", "Food" },
+	{ "drop.medkit", "Medikit" },
+	{ "drop.ammo", "Ammo" },
+}
+
+for index, entry in ipairs(entries) do
+	local button = Instance.new("TextButton")
+	button.Position = UDim2.fromOffset(12, 40 + (index - 1) * 44)
+	button.Size = UDim2.new(1, -24, 0, 36)
+	button.BackgroundColor3 = Color3.fromRGB(45, 52, 66)
+	button.TextColor3 = Color3.new(1, 1, 1)
+	button.Font = Enum.Font.GothamBold
+	button.TextSize = 15
+	button.Text = Strings.Get(entry[1])
+	button.Parent = panel
+	Instance.new("UICorner").Parent = button
+	button.Activated:Connect(function()
+		dropRemote:FireServer(entry[2])
+	end)
+end
+
+UserInputService.InputBegan:Connect(function(input, processed)
+	if not processed and input.KeyCode == Enum.KeyCode.X then
+		panel.Visible = not panel.Visible
+	end
+end)
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="RBX0000000000000000000000000000005C">
+				<Properties>
+					<string name="Name">FootstepClient</string>
+					<bool name="Disabled">false</bool>
+					<ProtectedString name="Source"><![CDATA[-- LocalScript: StarterPlayer > StarterPlayerScripts > FootstepClient
+-- Rumore dei passi legato al peso: più sei carico, più il passo è forte, basso e si sente da lontano.
+-- Chi corre fa ancora più rumore. Vale per i giocatori e per i bot: legge gli attributi "Weight" e
+-- "Sprinting" impostati dal server (sul Player o sul modello del bot, che ha il tag "Bot").
+--
+-- Per non avere i passi doppi il progetto include un LocalScript vuoto chiamato "RbxCharacterSounds"
+-- (sostituisce quello predefinito di Roblox): non cancellarlo.
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local CollectionService = game:GetService("CollectionService")
+local Workspace = game:GetService("Workspace")
+
+local localPlayer = Players.LocalPlayer
+
+local STEP_SOUND = "rbxasset://sounds/action_footsteps_plastic.mp3"
+local STEP_LENGTH = 4 -- stud percorsi tra un passo e l'altro
+local MIN_SPEED = 3
+
+-- [fonte] = { sound, timer }. La fonte è un Player oppure il Model di un bot.
+local trackers = {}
+
+local function getTracker(source, root)
+	local tracker = trackers[source]
+	if tracker and tracker.sound.Parent == root then
+		return tracker
+	end
+	if tracker then
+		tracker.sound:Destroy()
+	end
+
+	local sound = Instance.new("Sound")
+	sound.Name = "Footstep"
+	sound.SoundId = STEP_SOUND
+	sound.RollOffMode = Enum.RollOffMode.Linear
+	sound.RollOffMinDistance = 6
+	sound.Parent = root
+
+	tracker = { sound = sound, timer = 0 }
+	trackers[source] = tracker
+	return tracker
+end
+
+-- source: dove stanno gli attributi (Player o Model del bot); character: il personaggio che si muove
+local function updateSource(source, character, dt)
+	local root = character and character:FindFirstChild("HumanoidRootPart")
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	if not (root and humanoid and humanoid.Health > 0) then
+		return
+	end
+
+	local velocity = root.AssemblyLinearVelocity
+	local speed = Vector3.new(velocity.X, 0, velocity.Z).Magnitude
+	local grounded = humanoid.FloorMaterial ~= Enum.Material.Air
+
+	if speed > MIN_SPEED and grounded then
+		local tracker = getTracker(source, root)
+		tracker.timer += dt * speed
+		if tracker.timer >= STEP_LENGTH then
+			tracker.timer = 0
+
+			local weight = source:GetAttribute("Weight") or 10
+			local heaviness = math.clamp(weight / 40, 0, 1)
+			local sprinting = source:GetAttribute("Sprinting") == true
+
+			local volume = 0.25 + heaviness * 0.75
+			local range = 35 + weight * 2.5
+			if sprinting then
+				volume *= 1.4
+				range += 25
+			end
+			if source == localPlayer then
+				volume *= 0.4 -- i propri passi si sentono meno
+			end
+
+			local sound = tracker.sound
+			sound.Volume = math.min(volume, 1.5)
+			sound.RollOffMaxDistance = range
+			sound.PlaybackSpeed = 1.1 - heaviness * 0.35 -- più pesante = suono più grave
+			sound.TimePosition = 0
+			sound:Play()
+		end
+	else
+		local tracker = trackers[source]
+		if tracker then
+			tracker.timer = STEP_LENGTH * 0.7 -- il primo passo parte subito
+		end
+	end
+end
+
+RunService.Heartbeat:Connect(function(dt)
+	for _, player in ipairs(Players:GetPlayers()) do
+		updateSource(player, player.Character, dt)
+	end
+	for _, bot in ipairs(CollectionService:GetTagged("Bot")) do
+		updateSource(bot, bot, dt)
+	end
+
+	-- pulizia dei bot che non esistono più
+	for source, tracker in pairs(trackers) do
+		if typeof(source) == "Instance" and source:IsA("Model") and not source:IsDescendantOf(Workspace) then
+			tracker.sound:Destroy()
+			trackers[source] = nil
+		end
+	end
+end)
+
+Players.PlayerRemoving:Connect(function(player)
+	local tracker = trackers[player]
+	if tracker then
+		tracker.sound:Destroy()
+		trackers[player] = nil
+	end
+end)
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="RBX0000000000000000000000000000005D">
+				<Properties>
+					<string name="Name">LoadoutMenu</string>
+					<bool name="Disabled">false</bool>
+					<ProtectedString name="Source"><![CDATA[-- LocalScript: StarterPlayer > StarterPlayerScripts > LoadoutMenu
+-- Menu equipaggiamento (tasto B): scegli una classe preimpostata e personalizzala.
+-- Il peso e la velocità risultanti si vedono in tempo reale; il server ricontrolla tutto.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local UserInputService = game:GetService("UserInputService")
+
+local player = Players.LocalPlayer
+
+local EquipmentConfig = require(ReplicatedStorage:WaitForChild("EquipmentConfig"))
+local WeaponConfig = require(ReplicatedStorage:WaitForChild("WeaponConfig"))
+local Strings = require(ReplicatedStorage:WaitForChild("Strings"))
+local remotes = ReplicatedStorage:WaitForChild("LoadoutRemotes")
+local setLoadoutRemote = remotes:WaitForChild("SetLoadout")
+local resultRemote = remotes:WaitForChild("LoadoutResult")
+
+-- ===== Dati =====
+local function weaponNames(slot)
+	local list = {}
+	for name, cfg in pairs(WeaponConfig) do
+		if cfg.Slot == slot then
+			table.insert(list, name)
+		end
+	end
+	table.sort(list)
+	return list
+end
+
+local armorList = EquipmentConfig.ArmorOrder
+local primaryList = weaponNames("Primary")
+local secondaryList = weaponNames("Secondary")
+local meleeList = weaponNames("Melee")
+
+local loadout = table.clone(EquipmentConfig.Presets.Assault)
+
+-- ===== Utilità UI =====
+local function create(className, props, parent)
+	local instance = Instance.new(className)
+	for key, value in pairs(props) do
+		instance[key] = value
+	end
+	instance.Parent = parent
+	return instance
+end
+
+local function makeText(parent, text, position, size, textSize, align, color)
+	return create("TextLabel", {
+		BackgroundTransparency = 1,
+		Text = text,
+		Position = position,
+		Size = size,
+		TextSize = textSize,
+		Font = Enum.Font.Gotham,
+		TextColor3 = color or Color3.new(1, 1, 1),
+		TextXAlignment = align or Enum.TextXAlignment.Left,
+		TextWrapped = true,
+		TextYAlignment = Enum.TextYAlignment.Top,
+	}, parent)
+end
+
+local function makeButton(parent, text, position, size, onClick)
+	local button = create("TextButton", {
+		Text = text,
+		Position = position,
+		Size = size,
+		BackgroundColor3 = Color3.fromRGB(45, 52, 66),
+		TextColor3 = Color3.new(1, 1, 1),
+		Font = Enum.Font.GothamBold,
+		TextSize = 16,
+		AutoButtonColor = true,
+	}, parent)
+	create("UICorner", { CornerRadius = UDim.new(0, 6) }, button)
+	button.Activated:Connect(onClick)
+	return button
+end
+
+-- ===== Finestra =====
+local gui = create("ScreenGui", { Name = "LoadoutMenu", ResetOnSpawn = false, IgnoreGuiInset = true }, player:WaitForChild("PlayerGui"))
+
+local panel = create("Frame", {
+	AnchorPoint = Vector2.new(0.5, 0.5),
+	Position = UDim2.fromScale(0.5, 0.5),
+	Size = UDim2.fromOffset(600, 430),
+	BackgroundColor3 = Color3.fromRGB(20, 24, 32),
+	BackgroundTransparency = 0.05,
+	Visible = false,
+}, gui)
+create("UICorner", { CornerRadius = UDim.new(0, 10) }, panel)
+
+makeText(panel, Strings.Get("menu.title"), UDim2.fromOffset(16, 12), UDim2.fromOffset(300, 28), 22, nil, Color3.fromRGB(120, 200, 255)).Font = Enum.Font.GothamBold
+
+local descLabel = makeText(panel, "", UDim2.fromOffset(16, 285), UDim2.fromOffset(165, 130), 14, nil, Color3.fromRGB(190, 200, 215))
+local weightLabel = makeText(panel, "", UDim2.fromOffset(190, 340), UDim2.fromOffset(400, 24), 16)
+local statusText = makeText(panel, "", UDim2.fromOffset(190, 366), UDim2.fromOffset(400, 20), 14, nil, Color3.fromRGB(190, 200, 215))
+
+local refresh -- definita sotto
+
+-- Righe "< valore >"
+local rowY = 50
+local rowRefreshers = {}
+
+local function addCycleRow(title, list, key, displayOf)
+	local y = rowY
+	rowY += 40
+	makeText(panel, title, UDim2.fromOffset(190, y + 6), UDim2.fromOffset(120, 24), 16)
+	local value = makeText(panel, "", UDim2.fromOffset(349, y + 6), UDim2.fromOffset(150, 24), 16, Enum.TextXAlignment.Center)
+
+	local function step(direction)
+		local index = table.find(list, loadout[key]) or 1
+		index = (index - 1 + direction) % #list + 1
+		loadout[key] = list[index]
+		refresh()
+	end
+	makeButton(panel, "<", UDim2.fromOffset(315, y), UDim2.fromOffset(30, 32), function() step(-1) end)
+	makeButton(panel, ">", UDim2.fromOffset(503, y), UDim2.fromOffset(30, 32), function() step(1) end)
+
+	table.insert(rowRefreshers, function()
+		value.Text = displayOf(loadout[key])
+	end)
+end
+
+local function addCounterRow(title, key, max)
+	local y = rowY
+	rowY += 40
+	makeText(panel, title, UDim2.fromOffset(190, y + 6), UDim2.fromOffset(120, 24), 16)
+	local value = makeText(panel, "", UDim2.fromOffset(349, y + 6), UDim2.fromOffset(150, 24), 16, Enum.TextXAlignment.Center)
+
+	makeButton(panel, "-", UDim2.fromOffset(315, y), UDim2.fromOffset(30, 32), function()
+		loadout[key] = math.max(0, loadout[key] - 1)
+		refresh()
+	end)
+	makeButton(panel, "+", UDim2.fromOffset(503, y), UDim2.fromOffset(30, 32), function()
+		loadout[key] = math.min(max, loadout[key] + 1)
+		refresh()
+	end)
+
+	table.insert(rowRefreshers, function()
+		value.Text = tostring(loadout[key])
+	end)
+end
+
+local function armorText(name)
+	local armor = EquipmentConfig.Armors[name]
+	return ("%s (%d%%, %d kg)"):format(Strings.Get("armor." .. name), math.floor(armor.Protection * 100 + 0.5), armor.Weight)
+end
+
+local function weaponText(name)
+	return Strings.Get("weapon." .. name)
+end
+
+addCycleRow(Strings.Get("menu.armor"), armorList, "Armor", armorText)
+addCycleRow(Strings.Get("menu.primary"), primaryList, "Primary", weaponText)
+addCycleRow(Strings.Get("menu.secondary"), secondaryList, "Secondary", weaponText)
+addCycleRow(Strings.Get("menu.melee"), meleeList, "Melee", weaponText)
+addCounterRow(Strings.Get("menu.food"), "Food", EquipmentConfig.Food.Max)
+addCounterRow(Strings.Get("menu.medkit"), "Medikit", EquipmentConfig.Medikit.Max)
+addCounterRow(Strings.Get("menu.mags"), "PrimaryMags", EquipmentConfig.MaxPrimaryMags)
+
+function refresh()
+	for _, update in ipairs(rowRefreshers) do
+		update()
+	end
+	local weight = EquipmentConfig.LoadoutWeight(loadout, WeaponConfig)
+	local tier = EquipmentConfig.GetTier(weight)
+	local tooHeavy = weight > EquipmentConfig.MaxWeight
+	weightLabel.Text = Strings.Get("menu.weight", weight, EquipmentConfig.MaxWeight, math.floor(tier.Speed * 100 + 0.5))
+	weightLabel.TextColor3 = tooHeavy and Color3.fromRGB(255, 90, 90) or Color3.new(1, 1, 1)
+end
+
+-- Classi preimpostate
+for index, key in ipairs(EquipmentConfig.PresetOrder) do
+	local preset = EquipmentConfig.Presets[key]
+	makeButton(panel, Strings.Get("preset." .. key .. ".name"), UDim2.fromOffset(16, 50 + (index - 1) * 46), UDim2.fromOffset(165, 38), function()
+		loadout = table.clone(preset)
+		descLabel.Text = Strings.Get("preset." .. key .. ".desc")
+		refresh()
+	end)
+end
+
+makeButton(panel, Strings.Get("menu.confirm"), UDim2.fromOffset(190, 388), UDim2.fromOffset(180, 32), function()
+	statusText.Text = ""
+	setLoadoutRemote:FireServer(loadout)
+end).BackgroundColor3 = Color3.fromRGB(40, 120, 70)
+
+makeButton(panel, Strings.Get("menu.close"), UDim2.fromOffset(380, 388), UDim2.fromOffset(100, 32), function()
+	panel.Visible = false
+	player:SetAttribute("MenuOpen", false)
+end)
+
+resultRemote.OnClientEvent:Connect(function(ok, key, ...)
+	statusText.Text = Strings.Get(key, ...)
+	statusText.TextColor3 = ok and Color3.fromRGB(110, 220, 130) or Color3.fromRGB(255, 110, 110)
+end)
+
+-- ===== Apertura =====
+local function toggle()
+	panel.Visible = not panel.Visible
+	player:SetAttribute("MenuOpen", panel.Visible)
+end
+
+makeButton(gui, Strings.Get("menu.open"), UDim2.fromOffset(16, 16), UDim2.fromOffset(190, 34), toggle)
+
+UserInputService.InputBegan:Connect(function(input, processed)
+	if not processed and input.KeyCode == Enum.KeyCode.B then
+		toggle()
+	end
+end)
+
+refresh()
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="RBX0000000000000000000000000000005E">
+				<Properties>
+					<string name="Name">RadarClient</string>
+					<bool name="Disabled">false</bool>
+					<ProtectedString name="Source"><![CDATA[-- LocalScript: StarterPlayer > StarterPlayerScripts > RadarClient
+-- Minimappa tattica: tu e i compagni in tempo reale, gli avversari solo quando arriva
+-- l'impulso radar (poi il punto sbiadisce), più il bordo della zona sicura. Tasto M = ingrandisci.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local RunService = game:GetService("RunService")
+local UserInputService = game:GetService("UserInputService")
+local Workspace = game:GetService("Workspace")
+
+local player = Players.LocalPlayer
+local radarRemote = ReplicatedStorage:WaitForChild("MatchRemotes"):WaitForChild("RadarPulse")
+local traceRemote = ReplicatedStorage:WaitForChild("CommsRemotes"):WaitForChild("TraceMark")
+
+local SIZE_SMALL = 220
+local SIZE_BIG = 460
+local FADE_TIME = 25 -- secondi perché un punto avversario sbiadisca quasi del tutto
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "RadarHUD"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = true
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local map = Instance.new("Frame")
+map.AnchorPoint = Vector2.new(1, 0)
+map.Position = UDim2.new(1, -16, 0, 16)
+map.Size = UDim2.fromOffset(SIZE_SMALL, SIZE_SMALL)
+map.BackgroundColor3 = Color3.fromRGB(10, 18, 24)
+map.BackgroundTransparency = 0.15
+map.ClipsDescendants = true
+map.Visible = false
+map.Parent = gui
+
+local corner = Instance.new("UICorner")
+corner.CornerRadius = UDim.new(0.5, 0)
+corner.Parent = map
+
+local stroke = Instance.new("UIStroke")
+stroke.Color = Color3.fromRGB(70, 180, 220)
+stroke.Thickness = 2
+stroke.Parent = map
+
+-- cerchi di riferimento
+for _, scale in ipairs({ 0.33, 0.66 }) do
+	local ring = Instance.new("Frame")
+	ring.AnchorPoint = Vector2.new(0.5, 0.5)
+	ring.Position = UDim2.fromScale(0.5, 0.5)
+	ring.Size = UDim2.fromScale(scale, scale)
+	ring.BackgroundTransparency = 1
+	local ringCorner = Instance.new("UICorner")
+	ringCorner.CornerRadius = UDim.new(0.5, 0)
+	ringCorner.Parent = ring
+	local ringStroke = Instance.new("UIStroke")
+	ringStroke.Color = Color3.fromRGB(40, 90, 110)
+	ringStroke.Thickness = 1
+	ringStroke.Parent = ring
+	ring.Parent = map
+end
+
+-- bordo della zona sicura
+local zoneRing = Instance.new("Frame")
+zoneRing.AnchorPoint = Vector2.new(0.5, 0.5)
+zoneRing.Position = UDim2.fromScale(0.5, 0.5)
+zoneRing.Size = UDim2.fromScale(1, 1)
+zoneRing.BackgroundTransparency = 1
+local zoneCorner = Instance.new("UICorner")
+zoneCorner.CornerRadius = UDim.new(0.5, 0)
+zoneCorner.Parent = zoneRing
+local zoneStroke = Instance.new("UIStroke")
+zoneStroke.Color = Color3.fromRGB(80, 170, 255)
+zoneStroke.Thickness = 3
+zoneStroke.Parent = zoneRing
+zoneRing.Parent = map
+
+-- punti riutilizzabili
+local dots = {}
+local function getDot(index)
+	local dot = dots[index]
+	if not dot then
+		dot = Instance.new("Frame")
+		dot.AnchorPoint = Vector2.new(0.5, 0.5)
+		dot.BorderSizePixel = 0
+		local dotCorner = Instance.new("UICorner")
+		dotCorner.CornerRadius = UDim.new(0.5, 0)
+		dotCorner.Parent = dot
+		dot.Parent = map
+		dots[index] = dot
+	end
+	return dot
+end
+
+local pulses = {} -- lista di { Name, Color, Position, received }
+radarRemote.OnClientEvent:Connect(function(data)
+	local now = os.clock()
+	pulses = {}
+	for _, entry in ipairs(data) do
+		table.insert(pulses, {
+			Name = entry.Name,
+			Color = entry.Color,
+			Position = entry.Position,
+			received = now,
+		})
+	end
+end)
+
+-- Segnali radio intercettati: rivelano (con un po' di errore) dove ha trasmesso una squadra nemica
+local TRACE_COLOR = Color3.fromRGB(255, 150, 40)
+local TRACE_FADE = 15
+local traces = {}
+traceRemote.OnClientEvent:Connect(function(mark)
+	table.insert(traces, { Position = mark.Position, received = os.clock() })
+end)
+
+UserInputService.InputBegan:Connect(function(input, processed)
+	if not processed and input.KeyCode == Enum.KeyCode.M then
+		local big = map.Size.X.Offset == SIZE_SMALL
+		local size = big and SIZE_BIG or SIZE_SMALL
+		map.Size = UDim2.fromOffset(size, size)
+		map.AnchorPoint = big and Vector2.new(0.5, 0.5) or Vector2.new(1, 0)
+		map.Position = big and UDim2.fromScale(0.5, 0.5) or UDim2.new(1, -16, 0, 16)
+	end
+end)
+
+RunService.RenderStepped:Connect(function()
+	local inMatch = Workspace:GetAttribute("MatchState") == "InMatch"
+	map.Visible = inMatch
+	if not inMatch then
+		pulses = {}
+		traces = {}
+		return
+	end
+
+	local centerX = Workspace:GetAttribute("MapCenterX") or 0
+	local centerZ = Workspace:GetAttribute("MapCenterZ") or 0
+	local radius = Workspace:GetAttribute("MapRadius") or 400
+
+	local function toMap(position)
+		local nx = math.clamp((position.X - centerX) / radius, -1, 1)
+		local nz = math.clamp((position.Z - centerZ) / radius, -1, 1)
+		return UDim2.fromScale(0.5 + nx * 0.5, 0.5 + nz * 0.5)
+	end
+
+	local used = 0
+	local function drawDot(position, color, size, transparency)
+		used += 1
+		local dot = getDot(used)
+		dot.Visible = true
+		dot.Position = toMap(position)
+		dot.Size = UDim2.fromOffset(size, size)
+		dot.BackgroundColor3 = color
+		dot.BackgroundTransparency = transparency
+	end
+
+	-- zona sicura
+	local zone = Workspace:FindFirstChild("SafeZone")
+	if zone then
+		local ratio = math.clamp((zone.Size.Y / 2) / radius, 0, 1.5)
+		zoneRing.Size = UDim2.fromScale(ratio, ratio)
+		zoneRing.Visible = true
+	else
+		zoneRing.Visible = false
+	end
+
+	-- avversari: solo dagli impulsi radar, sbiadiscono col tempo
+	local now = os.clock()
+	local ownTeamName = player.Team and player.Team.Name
+	for _, pulse in ipairs(pulses) do
+		if pulse.Name ~= ownTeamName then
+			local age = math.clamp((now - pulse.received) / FADE_TIME, 0, 1)
+			drawDot(pulse.Position, pulse.Color, 12, 0.1 + age * 0.75)
+		end
+	end
+
+	-- segnali radio intercettati (più grandi, sbiadiscono in fretta)
+	for index = #traces, 1, -1 do
+		local age = (now - traces[index].received) / TRACE_FADE
+		if age >= 1 then
+			table.remove(traces, index)
+		else
+			drawDot(traces[index].Position, TRACE_COLOR, 16, 0.1 + age * 0.85)
+		end
+	end
+
+	-- compagni di squadra in tempo reale
+	if player.Team then
+		for _, other in ipairs(Players:GetPlayers()) do
+			if other ~= player and other.Team == player.Team then
+				local root = other.Character and other.Character:FindFirstChild("HumanoidRootPart")
+				local humanoid = other.Character and other.Character:FindFirstChildOfClass("Humanoid")
+				if root and humanoid and humanoid.Health > 0 then
+					drawDot(root.Position, Color3.fromRGB(90, 230, 120), 10, 0)
+				end
+			end
+		end
+	end
+
+	-- tu
+	local ownRoot = player.Character and player.Character:FindFirstChild("HumanoidRootPart")
+	if ownRoot then
+		drawDot(ownRoot.Position, Color3.new(1, 1, 1), 12, 0)
+	end
+
+	for index = used + 1, #dots do
+		dots[index].Visible = false
+	end
+end)
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="RBX0000000000000000000000000000005F">
+				<Properties>
+					<string name="Name">RbxCharacterSounds</string>
+					<bool name="Disabled">false</bool>
+					<ProtectedString name="Source"><![CDATA[-- LocalScript vuoto: sostituisce lo script predefinito dei suoni del personaggio di Roblox,
+-- così i passi li gestisce solo FootstepClient (peso, corsa, bot). Non cancellarlo e non rinominarlo.
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="RBX00000000000000000000000000000060">
+				<Properties>
+					<string name="Name">SquadChoiceClient</string>
+					<bool name="Disabled">false</bool>
+					<ProtectedString name="Source"><![CDATA[-- LocalScript: StarterPlayer > StarterPlayerScripts > SquadChoiceClient
+-- Durante il timer della lobby, se la tua squadra è incompleta compare questo pannello:
+-- scegli se riempire i posti vuoti con dei bot oppure prendere un bonus di salute.
+-- Vince la maggioranza della squadra; in parità o senza voti si usano i bot.
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local Workspace = game:GetService("Workspace")
+
+local player = Players.LocalPlayer
+
+local Strings = require(ReplicatedStorage:WaitForChild("Strings"))
+local remotes = ReplicatedStorage:WaitForChild("SquadRemotes")
+local infoRemote = remotes:WaitForChild("SquadInfo")
+local voteRemote = remotes:WaitForChild("SquadVote")
+
+local COLOR_IDLE = Color3.fromRGB(45, 52, 66)
+local COLOR_SELECTED = Color3.fromRGB(40, 120, 70)
+
+-- ===== UI =====
+local gui = Instance.new("ScreenGui")
+gui.Name = "SquadChoice"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = true
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local panel = Instance.new("Frame")
+panel.AnchorPoint = Vector2.new(0.5, 0)
+panel.Position = UDim2.new(0.5, 0, 0, 120)
+panel.Size = UDim2.fromOffset(440, 210)
+panel.BackgroundColor3 = Color3.fromRGB(20, 24, 32)
+panel.BackgroundTransparency = 0.05
+panel.Visible = false
+panel.Parent = gui
+Instance.new("UICorner").Parent = panel
+
+local function makeLabel(text, y, height, size, color, bold)
+	local label = Instance.new("TextLabel")
+	label.Position = UDim2.fromOffset(16, y)
+	label.Size = UDim2.fromOffset(408, height)
+	label.BackgroundTransparency = 1
+	label.Text = text
+	label.TextColor3 = color
+	label.Font = bold and Enum.Font.GothamBold or Enum.Font.Gotham
+	label.TextSize = size
+	label.TextWrapped = true
+	label.TextXAlignment = Enum.TextXAlignment.Left
+	label.TextYAlignment = Enum.TextYAlignment.Top
+	label.Parent = panel
+	return label
+end
+
+local function makeButton(x)
+	local button = Instance.new("TextButton")
+	button.Position = UDim2.fromOffset(x, 92)
+	button.Size = UDim2.fromOffset(198, 44)
+	button.BackgroundColor3 = COLOR_IDLE
+	button.TextColor3 = Color3.new(1, 1, 1)
+	button.Font = Enum.Font.GothamBold
+	button.TextSize = 15
+	button.TextWrapped = true
+	button.Parent = panel
+	local corner = Instance.new("UICorner")
+	corner.CornerRadius = UDim.new(0, 6)
+	corner.Parent = button
+	return button
+end
+
+local titleLabel = makeLabel("", 12, 24, 20, Color3.fromRGB(120, 200, 255), true)
+local missingLabel = makeLabel("", 42, 44, 15, Color3.new(1, 1, 1), false)
+local botsButton = makeButton(16)
+local healthButton = makeButton(226)
+local votesLabel = makeLabel("", 146, 20, 14, Color3.fromRGB(190, 200, 215), false)
+local membersLabel = makeLabel("", 170, 34, 14, Color3.fromRGB(190, 200, 215), false)
+
+-- ===== Stato =====
+local info = nil
+
+local function refresh()
+	local visible = info ~= nil
+		and info.missing > 0
+		and Workspace:GetAttribute("MatchState") == "Lobby"
+	panel.Visible = visible
+	if not visible then
+		return
+	end
+
+	titleLabel.Text = Strings.Get("squad.title")
+	missingLabel.Text = Strings.Get("squad.missing", info.missing)
+	botsButton.Text = Strings.Get("squad.opt_bots", info.missing)
+	healthButton.Text = Strings.Get("squad.opt_health", info.bonus)
+	botsButton.BackgroundColor3 = info.mine == "bots" and COLOR_SELECTED or COLOR_IDLE
+	healthButton.BackgroundColor3 = info.mine == "health" and COLOR_SELECTED or COLOR_IDLE
+	votesLabel.Text = Strings.Get("squad.votes", info.botVotes, info.healthVotes)
+	membersLabel.Text = Strings.Get("squad.members", table.concat(info.members, ", "))
+end
+
+local function vote(choice)
+	if not info then
+		return
+	end
+	info.mine = choice -- risposta immediata; il server poi manda i conteggi aggiornati
+	refresh()
+	voteRemote:FireServer(choice)
+end
+
+botsButton.Activated:Connect(function()
+	vote("bots")
+end)
+healthButton.Activated:Connect(function()
+	vote("health")
+end)
+
+infoRemote.OnClientEvent:Connect(function(newInfo)
+	info = newInfo
+	refresh()
+end)
+
+Workspace:GetAttributeChangedSignal("MatchState"):Connect(refresh)
+refresh()
+]]></ProtectedString>
+				</Properties>
+			</Item>
+			<Item class="LocalScript" referent="RBX00000000000000000000000000000061">
+				<Properties>
+					<string name="Name">WeaponClient</string>
+					<bool name="Disabled">false</bool>
+					<ProtectedString name="Source"><![CDATA[-- LocalScript: StarterPlayer > StarterPlayerScripts > WeaponClient  (sostituisce la versione precedente)
+-- Comandi: clic = spara | R = ricarica | 1/2/3 = primaria/secondaria/mischia
+--          Shift = sprint | F = cibo | G = medikit | B = menu equipaggiamento (LoadoutMenu)
+
+local Players = game:GetService("Players")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+local UserInputService = game:GetService("UserInputService")
+local RunService = game:GetService("RunService")
+
+local player = Players.LocalPlayer
+local camera = workspace.CurrentCamera
+
+local Config = require(ReplicatedStorage:WaitForChild("WeaponConfig"))
+local Strings = require(ReplicatedStorage:WaitForChild("Strings"))
+
+local weaponRemotes = ReplicatedStorage:WaitForChild("WeaponRemotes")
+local fireRemote = weaponRemotes:WaitForChild("Fire")
+local reloadRemote = weaponRemotes:WaitForChild("Reload")
+local switchRemote = weaponRemotes:WaitForChild("Switch")
+local syncRemote = weaponRemotes:WaitForChild("Sync")
+local ammoRemote = weaponRemotes:WaitForChild("AmmoUpdate")
+local hitRemote = weaponRemotes:WaitForChild("HitMarker")
+
+local loadoutRemotes = ReplicatedStorage:WaitForChild("LoadoutRemotes")
+local sprintRemote = loadoutRemotes:WaitForChild("Sprint")
+local useItemRemote = loadoutRemotes:WaitForChild("UseItem")
+
+local announceRemote = ReplicatedStorage:WaitForChild("MatchRemotes"):WaitForChild("Announce")
+
+local currentName = nil
+local ammo, reserve, reloading = 0, 0, false
+local holding = false
+local lastShot = 0
+
+-- ===== HUD =====
+local gui = Instance.new("ScreenGui")
+gui.Name = "CombatHUD"
+gui.ResetOnSpawn = false
+gui.IgnoreGuiInset = true
+gui.Parent = player:WaitForChild("PlayerGui")
+
+local function makeLabel(size, position, anchor, textSize, alignment)
+	local label = Instance.new("TextLabel")
+	label.AnchorPoint = anchor
+	label.Position = position
+	label.Size = size
+	label.BackgroundColor3 = Color3.fromRGB(15, 15, 20)
+	label.BackgroundTransparency = 0.5
+	label.TextColor3 = Color3.new(1, 1, 1)
+	label.Font = Enum.Font.GothamBold
+	label.TextSize = textSize
+	label.TextXAlignment = alignment
+	label.Text = ""
+	label.Parent = gui
+	return label
+end
+
+local ammoLabel = makeLabel(UDim2.fromOffset(300, 64), UDim2.new(1, -24, 1, -24), Vector2.new(1, 1), 22, Enum.TextXAlignment.Center)
+local statusLabel = makeLabel(UDim2.fromOffset(380, 84), UDim2.new(0, 24, 1, -24), Vector2.new(0, 1), 17, Enum.TextXAlignment.Left)
+
+local crosshair = Instance.new("Frame")
+crosshair.AnchorPoint = Vector2.new(0.5, 0.5)
+crosshair.Position = UDim2.fromScale(0.5, 0.5)
+crosshair.Size = UDim2.fromOffset(6, 6)
+crosshair.BackgroundColor3 = Color3.new(1, 1, 1)
+crosshair.BorderSizePixel = 0
+crosshair.Parent = gui
+
+local announceLabel = Instance.new("TextLabel")
+announceLabel.AnchorPoint = Vector2.new(0.5, 0)
+announceLabel.Position = UDim2.new(0.5, 0, 0, 80)
+announceLabel.Size = UDim2.fromOffset(700, 50)
+announceLabel.BackgroundTransparency = 1
+announceLabel.TextColor3 = Color3.new(1, 1, 1)
+announceLabel.TextStrokeTransparency = 0.4
+announceLabel.Font = Enum.Font.GothamBold
+announceLabel.TextSize = 28
+announceLabel.Text = ""
+announceLabel.Parent = gui
+
+local function refreshAmmo()
+	if not currentName then
+		ammoLabel.Text = ""
+		return
+	end
+	local cfg = Config[currentName]
+	local hint = Strings.Get("hud.slots_hint")
+	local weaponName = Strings.Get("weapon." .. currentName)
+	if cfg.Infinite then
+		ammoLabel.Text = weaponName .. "\n" .. hint
+	elseif reloading then
+		ammoLabel.Text = Strings.Get("hud.reloading", weaponName) .. "\n" .. hint
+	else
+		ammoLabel.Text = Strings.Get("hud.ammo", weaponName, ammo, reserve) .. "\n" .. hint
+	end
+end
+
+local function refreshStatus()
+	local character = player.Character
+	local humanoid = character and character:FindFirstChildOfClass("Humanoid")
+	local hp = humanoid and math.floor(humanoid.Health + 0.5) or 0
+	local armorKey = player:GetAttribute("ArmorName") or "Nessuna"
+	local armorName = Strings.Get("armor." .. armorKey)
+
+	statusLabel.Text = table.concat({
+		Strings.Get("hud.hp_stamina", hp, player:GetAttribute("Stamina") or 0),
+		Strings.Get("hud.armor", armorName, player:GetAttribute("ArmorIntegrity") or 0),
+		Strings.Get("hud.weight", player:GetAttribute("Weight") or 0, player:GetAttribute("SpeedPercent") or 100),
+		Strings.Get("hud.supplies", player:GetAttribute("Food") or 0, player:GetAttribute("Medikit") or 0),
+	}, "\n")
+end
+
+ammoRemote.OnClientEvent:Connect(function(_, weaponName, newAmmo, newReserve, isReloading)
+	currentName, ammo, reserve, reloading = weaponName, newAmmo, newReserve, isReloading
+	refreshAmmo()
+end)
+
+hitRemote.OnClientEvent:Connect(function(isHead)
+	crosshair.BackgroundColor3 = isHead and Color3.fromRGB(255, 200, 0) or Color3.fromRGB(255, 60, 60)
+	task.delay(0.12, function()
+		crosshair.BackgroundColor3 = Color3.new(1, 1, 1)
+	end)
+end)
+
+local announceId = 0
+-- il server manda una chiave di Strings (+ argomenti): qui diventa testo
+announceRemote.OnClientEvent:Connect(function(key, ...)
+	announceId += 1
+	local myId = announceId
+	announceLabel.Text = Strings.Get(key, ...)
+	task.delay(4, function()
+		if announceId == myId then
+			announceLabel.Text = ""
+		end
+	end)
+end)
+
+-- ===== Sparo =====
+local function getTarget()
+	local mouse = UserInputService:GetMouseLocation()
+	local ray = camera:ViewportPointToRay(mouse.X, mouse.Y)
+	local params = RaycastParams.new()
+	params.FilterType = Enum.RaycastFilterType.Exclude
+	params.FilterDescendantsInstances = { player.Character }
+	local result = workspace:Raycast(ray.Origin, ray.Direction * 2000, params)
+	if result then
+		return result.Position
+	end
+	return ray.Origin + ray.Direction * 2000
+end
+
+local function tryFire()
+	if not currentName or reloading or player:GetAttribute("MenuOpen") then
+		return
+	end
+	local cfg = Config[currentName]
+	if not cfg.Infinite and ammo <= 0 then
+		return
+	end
+	local now = os.clock()
+	if now - lastShot < cfg.FireRate then
+		return
+	end
+	lastShot = now
+	fireRemote:FireServer(getTarget()) -- munizioni e danni li gestisce il server
+end
+
+-- ===== Comandi =====
+local slotKeys = {
+	[Enum.KeyCode.One] = "Primary",
+	[Enum.KeyCode.Two] = "Secondary",
+	[Enum.KeyCode.Three] = "Melee",
+}
+
+UserInputService.InputBegan:Connect(function(input, processed)
+	if processed then
+		return
+	end
+	if input.UserInputType == Enum.UserInputType.MouseButton1 then
+		holding = true
+		tryFire()
+	elseif input.KeyCode == Enum.KeyCode.R then
+		reloadRemote:FireServer()
+	elseif slotKeys[input.KeyCode] then
+		switchRemote:FireServer(slotKeys[input.KeyCode])
+	elseif input.KeyCode == Enum.KeyCode.LeftShift then
+		sprintRemote:FireServer(true)
+	elseif input.KeyCode == Enum.KeyCode.F then
+		useItemRemote:FireServer("Food")
+	elseif input.KeyCode == Enum.KeyCode.G then
+		useItemRemote:FireServer("Medikit")
+	end
+end)
+
+UserInputService.InputEnded:Connect(function(input)
+	if input.UserInputType == Enum.UserInputType.MouseButton1 then
+		holding = false
+	elseif input.KeyCode == Enum.KeyCode.LeftShift then
+		sprintRemote:FireServer(false)
+	end
+end)
+
+RunService.RenderStepped:Connect(function()
+	refreshStatus()
+	if holding and currentName and Config[currentName].Auto then
+		tryFire()
+	end
+end)
+
+-- chiede al server lo stato delle munizioni all'avvio e ad ogni respawn
+syncRemote:FireServer()
+player.CharacterAdded:Connect(function()
+	task.wait(0.5)
+	syncRemote:FireServer()
+end)
+]]></ProtectedString>
+				</Properties>
+			</Item>
+		</Item>
+	</Item>
+</roblox>
