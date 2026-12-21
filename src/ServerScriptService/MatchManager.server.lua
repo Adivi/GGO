@@ -1,6 +1,11 @@
 -- Script: ServerScriptService > MatchManager
--- Torneo a squadre: lobby, formazione squadre, lancio sulla mappa, zona sicura
--- che si restringe, "impulso radar" periodico, ultima squadra in piedi vince.
+-- Torneo a squadre: lobby, formazione squadre, scelta delle squadre incomplete (bot oppure bonus salute),
+-- lancio sulla mappa, zona sicura che si restringe, "impulso radar" periodico, ultima squadra in piedi vince.
+--
+-- Le squadre si formano quando parte il timer della lobby. Se una squadra è incompleta, i suoi membri
+-- votano: "bots" (i posti vuoti vengono riempiti da bot) oppure "health" (ogni membro ha più HP massimi).
+-- Vince la maggioranza; in parità o senza voti si usano i bot. Le squadre mancanti per arrivare a
+-- MinSquads sono sempre fatte solo di bot.
 
 local Players = game:GetService("Players")
 local Teams = game:GetService("Teams")
@@ -8,11 +13,17 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local TweenService = game:GetService("TweenService")
 local Workspace = game:GetService("Workspace")
 
+local BotService = require(script.Parent:WaitForChild("BotService"))
+
 local CONFIG = {
-	MinPlayers = 2, -- per i test; sul gioco vero alzalo (es. 6)
+	MinPlayers = 1, -- giocatori umani minimi per far partire il timer (i bot riempiono il resto)
 	SquadSize = 3,
 	LobbyCountdown = 20,
 	EndScreenTime = 8,
+
+	FillWithBots = true, -- false = niente bot e niente scelta: le squadre restano incomplete
+	MinSquads = 2, -- squadre minime in partita: le mancanti sono fatte solo di bot
+	HealthBonusPerMissing = 30, -- HP massimi in più per ogni posto vuoto, se la squadra sceglie il bonus
 
 	MapCenter = Vector3.new(0, 0, 0),
 	MapRadius = 400, -- raggio iniziale della zona sicura
@@ -29,6 +40,7 @@ local CONFIG = {
 	RadarInterval = 45, -- ogni quanti secondi si rivela la posizione delle squadre
 }
 
+-- ===== Remotes =====
 local remotes = Instance.new("Folder")
 remotes.Name = "MatchRemotes"
 remotes.Parent = ReplicatedStorage
@@ -38,16 +50,34 @@ announceRemote.Name = "Announce"
 announceRemote.Parent = remotes
 
 -- Dati del radar: lista di { Name, Color, Position } per ogni squadra viva.
--- Il client può usarli per disegnare i punti sulla mappa (prossimo passo).
 local radarRemote = Instance.new("RemoteEvent")
 radarRemote.Name = "RadarPulse"
 radarRemote.Parent = remotes
 
+local squadRemotes = Instance.new("Folder")
+squadRemotes.Name = "SquadRemotes"
+squadRemotes.Parent = ReplicatedStorage
+
+-- server -> client: { missing, bonus, members, botVotes, healthVotes, mine }
+local squadInfoRemote = Instance.new("RemoteEvent")
+squadInfoRemote.Name = "SquadInfo"
+squadInfoRemote.Parent = squadRemotes
+
+-- client -> server: "bots" oppure "health"
+local squadVoteRemote = Instance.new("RemoteEvent")
+squadVoteRemote.Name = "SquadVote"
+squadVoteRemote.Parent = squadRemotes
+
 Players.CharacterAutoLoads = false
 
+-- ===== Stato =====
 local matchActive = false
 local participants = {} -- [player] = true finché è vivo
-local squads = {}
+local botParticipants = {} -- [bot] = true finché è vivo
+local squads = {} -- squadre della partita in corso
+local lobbySquads = {} -- squadre formate durante il timer
+local lobbySignature = nil -- chi c'era in lobby quando sono state formate
+local squadVotes = {} -- [player] = "bots" | "health"
 local zonePart = nil
 local zoneDamage = 1
 
@@ -86,18 +116,31 @@ local function aliveSquadCount()
 			count += 1
 		end
 	end
+	for bot in pairs(botParticipants) do
+		if not seen[bot.team] then
+			seen[bot.team] = true
+			count += 1
+		end
+	end
 	return count
 end
 
 -- ===== Squadre =====
 
+-- Crea le squadre (con i loro Team) e vi distribuisce i giocatori. Le squadre oltre quelle
+-- necessarie ai giocatori, fino a MinSquads, restano senza membri: le riempiranno i bot.
 local function buildSquads(playerList)
 	for i = #playerList, 2, -1 do
 		local j = math.random(i)
 		playerList[i], playerList[j] = playerList[j], playerList[i]
 	end
 
-	local count = math.max(1, math.ceil(#playerList / CONFIG.SquadSize))
+	local humanCount = math.max(1, math.ceil(#playerList / CONFIG.SquadSize))
+	local count = humanCount
+	if CONFIG.FillWithBots then
+		count = math.max(count, CONFIG.MinSquads)
+	end
+
 	local result = {}
 	for i = 1, count do
 		local team = Instance.new("Team")
@@ -105,16 +148,132 @@ local function buildSquads(playerList)
 		team.TeamColor = BrickColor.palette(i * 5 % 128)
 		team.AutoAssignable = false
 		team.Parent = Teams
-		result[i] = { team = team, members = {} }
+		result[i] = { team = team, members = {}, bots = {}, botCount = 0, healthBonus = 0 }
 	end
 
 	for index, plr in ipairs(playerList) do
-		local squad = result[(index - 1) % count + 1]
+		local squad = result[(index - 1) % humanCount + 1]
 		plr.Team = squad.team
 		table.insert(squad.members, plr)
 	end
 	return result
 end
+
+local function missingSlots(squad)
+	return math.max(0, CONFIG.SquadSize - #squad.members)
+end
+
+local function voteCounts(squad)
+	local health, bots = 0, 0
+	for _, plr in ipairs(squad.members) do
+		if squadVotes[plr] == "health" then
+			health += 1
+		else
+			bots += 1 -- chi non ha votato conta come "bots"
+		end
+	end
+	return health, bots
+end
+
+-- Dice a ogni membro lo stato della sua squadra (posti vuoti, voti, scelta personale)
+local function sendSquadInfo(squad)
+	local missing = 0
+	if CONFIG.FillWithBots and #squad.members > 0 then
+		missing = missingSlots(squad)
+	end
+
+	local names = {}
+	for _, plr in ipairs(squad.members) do
+		table.insert(names, plr.DisplayName)
+	end
+	local health, bots = voteCounts(squad)
+
+	for _, plr in ipairs(squad.members) do
+		squadInfoRemote:FireClient(plr, {
+			missing = missing,
+			bonus = CONFIG.HealthBonusPerMissing * missing,
+			members = names,
+			botVotes = bots,
+			healthVotes = health,
+			mine = squadVotes[plr] or "bots",
+		})
+	end
+end
+
+-- Decide come completare la squadra: bot, bonus salute, oppure squadra tutta di bot
+local function decideFill(squad)
+	squad.botCount = 0
+	squad.healthBonus = 0
+	if not CONFIG.FillWithBots then
+		return
+	end
+
+	if #squad.members == 0 then
+		squad.botCount = CONFIG.SquadSize
+		return
+	end
+
+	local missing = missingSlots(squad)
+	if missing > 0 then
+		local health, bots = voteCounts(squad)
+		if health > bots then
+			squad.healthBonus = CONFIG.HealthBonusPerMissing * missing
+		else
+			squad.botCount = missing
+		end
+	end
+end
+
+-- ===== Squadre della lobby (formate quando parte il timer) =====
+
+local function playerSignature()
+	local ids = {}
+	for _, plr in ipairs(Players:GetPlayers()) do
+		table.insert(ids, plr.UserId)
+	end
+	table.sort(ids)
+	return table.concat(ids, ",")
+end
+
+local function destroyLobbySquads()
+	for _, squad in ipairs(lobbySquads) do
+		squad.team:Destroy()
+	end
+	lobbySquads = {}
+	lobbySignature = nil
+end
+
+-- Forma le squadre; le rifà solo se qualcuno è entrato o uscito (i voti restano ai giocatori)
+local function refreshLobbySquads()
+	local signature = playerSignature()
+	if signature == lobbySignature then
+		return
+	end
+	for _, squad in ipairs(lobbySquads) do
+		squad.team:Destroy()
+	end
+	lobbySquads = buildSquads(Players:GetPlayers())
+	lobbySignature = signature
+	for _, squad in ipairs(lobbySquads) do
+		sendSquadInfo(squad)
+	end
+end
+
+squadVoteRemote.OnServerEvent:Connect(function(plr, choice)
+	if choice ~= "bots" and choice ~= "health" then
+		return
+	end
+	if Workspace:GetAttribute("MatchState") ~= "Lobby" then
+		return -- dopo l'inizio della partita la scelta è bloccata
+	end
+	squadVotes[plr] = choice
+	for _, squad in ipairs(lobbySquads) do
+		if table.find(squad.members, plr) then
+			sendSquadInfo(squad)
+			break
+		end
+	end
+end)
 
 -- ===== Zona sicura =====
 
@@ -161,6 +320,7 @@ local function zoneDamageLoop()
 			return
 		end
 		local radius = zonePart.Size.Y / 2
+
 		for plr in pairs(participants) do
 			local character = plr.Character
 			local humanoid = character and character:FindFirstChildOfClass("Humanoid")
@@ -169,7 +329,19 @@ local function zoneDamageLoop()
 				local flat = Vector2.new(root.Position.X - CONFIG.MapCenter.X, root.Position.Z - CONFIG.MapCenter.Z)
 				if flat.Magnitude > radius then
 					humanoid:SetAttribute("LastAttacker", nil)
+					humanoid:SetAttribute("LastAttackerName", nil)
 					humanoid:TakeDamage(zoneDamage)
+				end
+			end
+		end
+
+		for bot in pairs(botParticipants) do
+			local root = bot.root
+			if root.Parent and bot.humanoid.Health > 0 then
+				local flat = Vector2.new(root.Position.X - CONFIG.MapCenter.X, root.Position.Z - CONFIG.MapCenter.Z)
+				if flat.Magnitude > radius then
+					bot.humanoid:SetAttribute("LastAttackerName", nil)
+					bot.humanoid:TakeDamage(zoneDamage)
 				end
 			end
 		end
@@ -194,6 +366,12 @@ local function radarLoop()
 					n += 1
 				end
 			end
+			for _, bot in ipairs(squad.bots) do
+				if botParticipants[bot] and bot.root.Parent then
+					sum += bot.root.Position
+					n += 1
+				end
+			end
 			if n > 0 then
 				table.insert(data, {
 					Name = squad.team.Name,
@@ -209,25 +387,36 @@ end
 
 -- ===== Eliminazioni =====
 
+local function announceKill(victimName, humanoid)
+	local killerName = humanoid:GetAttribute("LastAttackerName")
+	if killerName then
+		say("match.kill", killerName, victimName)
+	else
+		say("match.zone_kill", victimName)
+	end
+end
+
 local function hookDeath(plr, humanoid)
 	humanoid.Died:Connect(function()
 		if not participants[plr] then
 			return
 		end
 		participants[plr] = nil
-
-		local killerId = humanoid:GetAttribute("LastAttacker")
-		local killer = killerId and Players:GetPlayerByUserId(killerId)
-		if killer then
-			say("match.kill", killer.Name, plr.Name)
-		else
-			say("match.zone_kill", plr.Name)
-		end
+		announceKill(plr.Name, humanoid)
 	end)
+end
+
+local function onBotDied(bot)
+	if not botParticipants[bot] then
+		return
+	end
+	botParticipants[bot] = nil
+	announceKill(bot.name, bot.humanoid)
 end
 
 Players.PlayerRemoving:Connect(function(plr)
 	participants[plr] = nil
+	squadVotes[plr] = nil
 end)
 
 -- ===== Flusso della partita =====
@@ -243,19 +432,31 @@ end
 
 local function runMatch()
 	matchActive = true
-	Workspace:SetAttribute("MatchState", "InMatch")
+	Workspace:SetAttribute("MatchState", "InMatch") -- da qui i voti sono bloccati
 	-- il radar sul client usa questi valori per disegnare la mappa
 	Workspace:SetAttribute("MapCenterX", CONFIG.MapCenter.X)
 	Workspace:SetAttribute("MapCenterZ", CONFIG.MapCenter.Z)
 	Workspace:SetAttribute("MapRadius", CONFIG.MapRadius)
 	table.clear(participants)
+	table.clear(botParticipants)
 
-	squads = buildSquads(Players:GetPlayers())
+	-- squadre formate in lobby (rifatte solo se qualcuno è entrato o uscito all'ultimo istante)
+	refreshLobbySquads()
+	squads = lobbySquads
+	lobbySquads = {}
+	lobbySignature = nil
+	for _, squad in ipairs(squads) do
+		decideFill(squad)
+	end
+
 	createZone()
 	zoneDamage = 1
 
+	local pendingBots = 0
 	for _, squad in ipairs(squads) do
 		local cx, cz = randomPointInMap(CONFIG.MapRadius * 0.85)
+		local total = #squad.members + squad.botCount
+
 		for i, plr in ipairs(squad.members) do
 			participants[plr] = true
 			task.spawn(function()
@@ -264,12 +465,57 @@ local function runMatch()
 				if not character then
 					return
 				end
-				local angle = (i / #squad.members) * math.pi * 2
+				local angle = (i / total) * math.pi * 2
 				character:PivotTo(CFrame.new(groundPosition(cx + math.cos(angle) * 6, cz + math.sin(angle) * 6)))
 				local humanoid = character:WaitForChild("Humanoid")
+				if squad.healthBonus > 0 then
+					humanoid.MaxHealth += squad.healthBonus
+					humanoid.Health = humanoid.MaxHealth
+				end
 				hookDeath(plr, humanoid)
 			end)
 		end
+
+		-- i bot completano la squadra
+		for b = 1, squad.botCount do
+			pendingBots += 1
+			task.spawn(function()
+				local angle = ((#squad.members + b) / total) * math.pi * 2
+				local bot = BotService.Spawn({
+					team = squad.team,
+					position = groundPosition(cx + math.cos(angle) * 6, cz + math.sin(angle) * 6),
+					onDied = onBotDied,
+				})
+				if bot then
+					botParticipants[bot] = true
+					table.insert(squad.bots, bot)
+				end
+				pendingBots -= 1
+			end)
+		end
+	end
+
+	-- aspetta che i bot siano stati creati (al massimo 15 secondi)
+	local waited = 0
+	while pendingBots > 0 and waited < 15 do
+		task.wait(0.25)
+		waited += 0.25
+	end
+
+	-- avvisa le squadre di come sono state completate
+	local totalBots = 0
+	for _, squad in ipairs(squads) do
+		totalBots += #squad.bots
+		for _, plr in ipairs(squad.members) do
+			if #squad.bots > 0 then
+				announceRemote:FireClient(plr, "match.squad_bots", #squad.bots)
+			elseif squad.healthBonus > 0 then
+				announceRemote:FireClient(plr, "match.squad_health", squad.healthBonus)
+			end
+		end
+	end
+	if totalBots > 0 then
+		say("match.bots_added", totalBots)
 	end
 
 	task.wait(2)
@@ -278,10 +524,14 @@ local function runMatch()
 	task.spawn(zoneDamageLoop)
 	task.spawn(radarLoop)
 
+	local humansOut = false
 	while matchActive do
 		task.wait(1)
 		if aliveSquadCount() <= 1 then
 			matchActive = false
+		elseif CONFIG.FillWithBots and next(participants) == nil then
+			matchActive = false -- tutti i giocatori sono fuori: la partita finisce
+			humansOut = true
 		end
 	end
 
@@ -290,7 +540,15 @@ local function runMatch()
 		winner = plr.Team
 		break
 	end
-	if winner then
+	if not winner then
+		for bot in pairs(botParticipants) do
+			winner = bot.team
+			break
+		end
+	end
+	if humansOut then
+		say("match.humans_out")
+	elseif winner then
 		say("match.winner", winner.Name)
 	else
 		say("match.draw")
@@ -303,6 +561,8 @@ local function runMatch()
 		zonePart = nil
 	end
 	table.clear(participants)
+	table.clear(botParticipants)
+	BotService.CleanupAll()
 	for _, squad in ipairs(squads) do
 		squad.team:Destroy()
 	end
@@ -329,6 +589,7 @@ end)
 -- ===== Ciclo principale =====
 while true do
 	Workspace:SetAttribute("MatchState", "Lobby")
+	destroyLobbySquads()
 	loadLobbyCharacters()
 
 	local ready = false
@@ -342,6 +603,7 @@ while true do
 				ready = false
 				break
 			end
+			refreshLobbySquads() -- all'inizio del timer le squadre si formano e quelle incomplete possono scegliere
 			if t <= 5 or t % 5 == 0 then
 				say("match.countdown", t)
 			end

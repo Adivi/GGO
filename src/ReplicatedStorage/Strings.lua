@@ -102,6 +102,18 @@ tables.en = {
 	["match.winner"] = "%s wins the tournament!",
 	["match.draw"] = "Draw: no squad survived",
 	["match.in_progress"] = "Match in progress: you will join the next one",
+	["match.bots_added"] = "%d bots joined to complete the squads",
+	["match.humans_out"] = "All players are out: round over",
+	["match.squad_bots"] = "Your squad was completed with %d bot(s)",
+	["match.squad_health"] = "Your squad took the health bonus: +%d max HP",
+
+	-- ===== Squad choice (incomplete squads) =====
+	["squad.title"] = "YOUR SQUAD IS INCOMPLETE",
+	["squad.missing"] = "%d slot(s) open. Choose how to fill the gap before the timer ends:",
+	["squad.opt_bots"] = "Fill with %d bot(s)",
+	["squad.opt_health"] = "+%d max HP bonus",
+	["squad.votes"] = "Votes: bots %d | health %d (tie = bots)",
+	["squad.members"] = "Squad: %s",
 
 	-- ===== Team radio =====
 	["comms.signal"] = "Team radio: %d%%",

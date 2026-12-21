@@ -7,6 +7,7 @@ local Workspace = game:GetService("Workspace")
 
 local Config = require(ReplicatedStorage:WaitForChild("WeaponConfig"))
 local PlayerState = require(script.Parent:WaitForChild("PlayerState"))
+local BotService = require(script.Parent:WaitForChild("BotService"))
 
 local DRAW_TIME = 0.35 -- tempo per estrarre un'arma dopo il cambio
 
@@ -110,6 +111,11 @@ local function applyHit(shooter, cfg, result)
 		if victim.Team ~= nil and victim.Team == shooter.Team then
 			return
 		end
+	elseif BotService.IsBot(model) then
+		-- niente fuoco amico nemmeno sui bot della propria squadra
+		if shooter.Team ~= nil and BotService.TeamOf(model) == shooter.Team then
+			return
+		end
 	end
 
 	local isHead = hitPart.Name == "Head"
@@ -119,9 +125,12 @@ local function applyHit(shooter, cfg, result)
 	end
 	if victim then
 		damage = PlayerState.ApplyDamage(victim, damage) -- armatura e usura
+	elseif BotService.IsBot(model) then
+		damage = BotService.ApplyDamage(model, damage)
 	end
 
 	humanoid:SetAttribute("LastAttacker", shooter.UserId)
+	humanoid:SetAttribute("LastAttackerName", shooter.Name) -- per il kill feed
 	humanoid:TakeDamage(damage)
 	hitRemote:FireClient(shooter, isHead)
 end
